@@ -1,0 +1,40 @@
+{
+  "name": "shiftguard",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "author": "Vishal Agrawal",
+  "license": "Apache-2.0",
+  "repository": "github:vishal88736/shiftguard",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint \"**/*.ts\"",
+    "test": "vitest run",
+    "build": "tsc",
+    "verify": "npm run typecheck && npm run lint && npm test && npm run build",
+    "doctor": "tsx src/cli.ts doctor",
+    "brief:check": "tsx src/cli.ts brief:check",
+    "shift:start": "tsx src/cli.ts shift:start",
+    "report": "tsx src/cli.ts report",
+    "test:pull-the-plug": "tsx scripts/pull-the-plug.ts"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^4.1.12",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^4.1.12"
+  }
+}

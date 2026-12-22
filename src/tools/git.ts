@@ -99,6 +99,16 @@ export async function validate(s: Settings) {
   )
     throw Error("Use clean target main");
 }
+export function dependencyCommand(dir: string): [string, string[]] {
+  if (existsSync(resolve(dir, "package-lock.json")))
+    return ["npm", ["ci", "--ignore-scripts", "--no-audit"]];
+  if (existsSync(resolve(dir, "pnpm-lock.yaml")))
+    return [
+      "pnpm",
+      ["install", "--frozen-lockfile", "--ignore-scripts", "--prefer-offline"],
+    ];
+  throw Error("A supported lockfile is required");
+}
 export async function prepare(s: Settings, c: Checkpoint, t: Task) {
   t.branch = "shiftguard/" + c.shift + "/" + t.id;
   save(c);
@@ -124,8 +134,8 @@ export async function prepare(s: Settings, c: Checkpoint, t: Task) {
     !lstatSync(source).isFile()
   )
     throw Error("Unsafe source");
-  if (!existsSync(dir + "/node_modules"))
-    await command("npm", ["ci", "--ignore-scripts", "--no-audit"], dir);
+  const [manager, args] = dependencyCommand(dir);
+  await command(manager, args, dir);
 }
 export async function inspect(dir: string, base: string): Promise<Change[]> {
   await git(dir, "add", "-A");

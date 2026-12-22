@@ -40,7 +40,7 @@ Fill in the local .env file before running doctor.
 
 The example is configured for a running Ollama service with `gemma4:e4b` on loopback. Run `ollama pull gemma4:e4b` if the model is absent. With offline Tirion and the local Gemma profile, ShiftGuard starts a temporary loopback endpoint for each worker. It sets the Ollama chat request's `think` flag to false and temperature to zero, relays the original stream, and closes when the worker exits. The installed Tirion version omitted the flag with `--reasoning-effort off`. To use a different configured Tirion provider, remove the example's `TIRION_*` and `OLLAMA_*` settings.
 
-The target needs a package-lock.json, npm scripts named lint, typecheck and test, and SonarQube Cloud analysis on draft PRs. The worktree uses npm ci --ignore-scripts. Ensure the target supports this. GitHub credentials must permit creating and closing drafts and pushing and deleting ShiftGuard branches. Authorize these actions before starting. The default settings allow one task every 20 minutes for 380 minutes.
+The target needs a package-lock.json or pnpm-lock.yaml, npm scripts named lint, typecheck and test, and SonarQube Cloud analysis on draft PRs. Worktrees use `npm ci --ignore-scripts` or `pnpm install --frozen-lockfile --ignore-scripts --prefer-offline`. Install the target’s package manager and verify its frozen install works. The example sets `SHIFT_DNS_ORDER=ipv4first` for hosts with unreliable IPv6. GitHub credentials must permit creating and closing drafts and pushing and deleting ShiftGuard branches. Authorize these actions before starting. The default settings allow one task every 20 minutes for 380 minutes.
 
 ```sh
 npm run doctor

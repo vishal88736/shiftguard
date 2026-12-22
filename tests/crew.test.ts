@@ -56,7 +56,13 @@ it.each(["VERIFIED", "REVERTED", "PENDING_APPROVAL"])(
     }
   },
 );
-import { git, inspect, cleanup, tree } from "../src/tools/git.js";
+import {
+  git,
+  inspect,
+  cleanup,
+  tree,
+  dependencyCommand,
+} from "../src/tools/git.js";
 import { writeFileSync, existsSync } from "node:fs";
 it("rolls back a real Git worktree without changing main", async () => {
   const s = config(),
@@ -65,6 +71,12 @@ it("rolls back a real Git worktree without changing main", async () => {
   process.chdir(dir);
   try {
     s.repo = dir;
+    expect(() => dependencyCommand(dir)).toThrow("lockfile");
+    writeFileSync("pnpm-lock.yaml", "lockfileVersion: '9.0'\n");
+    expect(dependencyCommand(dir)).toEqual([
+      "pnpm",
+      ["install", "--frozen-lockfile", "--ignore-scripts", "--prefer-offline"],
+    ]);
     await git(dir, "init", "-b", "main");
     writeFileSync("a.ts", "old\n");
     await git(dir, "add", "a.ts");

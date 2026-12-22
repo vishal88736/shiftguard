@@ -1,3 +1,4 @@
+import { setDefaultResultOrder } from "node:dns";
 import { startDesk } from "./desk.js";
 import { config } from "./config.js";
 import { schedule } from "./omega/scheduler.js";
@@ -63,6 +64,8 @@ async function doctor(s: Settings) {
 async function main() {
   if (process.argv[2] === "ui") return startDesk();
   const s = config();
+  if (process.env.SHIFT_DNS_ORDER === "ipv4first")
+    setDefaultResultOrder("ipv4first");
   switch (process.argv[2]) {
     case "brief:check":
       console.log(s.policy);

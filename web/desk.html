@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shift desk · ShiftGuard</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/workspace.css" />
+    <script type="module" src="/desk.js"></script>
+  </head>
+  <body class="workspace">
+    <a href="#desk" class="skip">Skip to work</a>
+    <div class="bar">
+      <header class="wrap">
+        <a href="/" class="brand"
+          ><img width="36" height="36" src="/mark.svg" alt="" />ShiftGuard</a
+        >
+        <a href="/" class="home">← Back to home</a>
+      </header>
+    </div>
+    <main class="wrap">
+      <section id="desk" aria-labelledby="desk-title">
+        <div class="section-head">
+          <div>
+            <p class="label">Workspace</p>
+            <h1 id="desk-title">Shift desk</h1>
+          </div>
+          <span class="status" role="status" id="state">Connecting…</span>
+        </div>
+        <section class="now" aria-labelledby="current">
+          <div class="current-row">
+            <div>
+              <p class="label">Current work</p>
+              <h2 id="current">Reading shift…</h2>
+              <p id="progress"></p>
+            </div>
+            <button id="handover" class="btn outline">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M6 3h9l4 4v14H5V3Z M14 3v5h5M9 12h6m-6 4h6" /></svg
+              >Morning report
+            </button>
+          </div>
+          <ol class="path" aria-label="Crew progress">
+            <li id="stage-scout"><span>01</span>Scout</li>
+            <li id="stage-policy"><span>02</span>Policy Gate</li>
+            <li id="stage-fixer"><span>03</span>Tirion Fixer</li>
+            <li id="stage-verifier"><span>04</span>Verifier</li>
+          </ol>
+        </section>
+        <div class="console">
+          <div class="toolbar">
+            <strong id="repo">Local workspace</strong>
+            <div class="filters" role="group" aria-label="Filter recorded work">
+              <button data-filter="activity" aria-pressed="true">
+                Activity
+              </button>
+              <button data-filter="drafts" aria-pressed="false">
+                Drafts <span id="draft-count">—</span>
+              </button>
+              <button data-filter="review" aria-pressed="false">
+                Approvals <span id="approval-count">—</span>
+              </button>
+            </div>
+          </div>
+          <div class="work">
+            <ol id="events">
+              <li>Checking the local shift journal…</li>
+            </ol>
+            <aside>
+              <h2>On this shift</h2>
+              <dl>
+                <div>
+                  <dt>Cycles</dt>
+                  <dd id="cycles">—</dd>
+                </div>
+                <div>
+                  <dt>Latest gate</dt>
+                  <dd id="gate">—</dd>
+                </div>
+                <div>
+                  <dt>Reverted</dt>
+                  <dd id="reverted">—</dd>
+                </div>
+                <div>
+                  <dt>Next check</dt>
+                  <dd id="next">—</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+          <div class="console-foot">
+            <span id="stamp"></span><button id="refresh">Refresh</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Read-only · Updates every 10 seconds</span
+      ><a href="https://github.com/vishal88736/shiftguard#setup"
+        >Setup guide ↗</a
+      >
+    </footer>
+    <dialog id="summary" aria-labelledby="summary-title">
+      <form method="dialog">
+        <button aria-label="Close report">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="summary-title">Morning report</h2>
+      <pre id="report-text"></pre>
+      <a href="/morning-report.md" download class="btn solid" id="download"
+        >Download Markdown</a
+      >
+    </dialog>
+  </body>
+</html>

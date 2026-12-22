@@ -2,7 +2,7 @@
 import { it, expect, vi } from "vitest";
 import { readFileSync } from "node:fs";
 it("shows recorded work safely and keeps controls usable on refresh failure", async () => {
-  const html = readFileSync("web/index.html", "utf8");
+  const html = readFileSync("web/desk.html", "utf8");
   const page = new DOMParser().parseFromString(html, "text/html");
   document.body.replaceChildren(...Array.from(page.body.childNodes));
   const find = (selector: string) =>
@@ -40,13 +40,6 @@ it("shows recorded work safely and keeps controls usable on refresh failure", as
   find("[data-filter=review]").click();
   expect(find("#events").textContent).toContain("<b>protected</b>");
   expect(document.querySelector("#events b")).toBeNull();
-  find("#pip").click();
-  expect(find("#pip-line").textContent).toContain("Pip");
-  document.dispatchEvent(
-    new MouseEvent("pointermove", { clientX: 20, clientY: 10 }),
-  );
-  find("#setup").click();
-  expect(open).toHaveBeenCalled();
   calls.mockResolvedValueOnce({ ok: true, text: async () => "# Handover" });
   find("#handover").click();
   await vi.waitFor(() =>
@@ -78,5 +71,29 @@ it("shows recorded work safely and keeps controls usable on refresh failure", as
   calls.mockRejectedValueOnce(Error("offline"));
   find("#refresh").click();
   await vi.waitFor(() => expect(find("#state").textContent).toBe("Offline"));
+  vi.unstubAllGlobals();
+});
+
+it("keeps the interactive owl on a separate landing page", async () => {
+  const page = new DOMParser().parseFromString(
+    readFileSync("web/index.html", "utf8"),
+    "text/html",
+  );
+  document.body.replaceChildren(...Array.from(page.body.childNodes));
+  vi.stubGlobal("matchMedia", () => ({ matches: false }));
+  const open = vi.fn();
+  HTMLDialogElement.prototype.showModal = open;
+  const find = (selector: string) =>
+    document.querySelector<HTMLElement>(selector)!;
+  await import("../web/home.js");
+  expect(document.querySelector("#events")).toBeNull();
+  expect(find(".buttons a").getAttribute("href")).toBe("/desk");
+  find("#pip").click();
+  expect(find("#pip-line").textContent).toContain("Pip");
+  document.dispatchEvent(
+    new MouseEvent("pointermove", { clientX: 20, clientY: 10 }),
+  );
+  find("#setup").click();
+  expect(open).toHaveBeenCalled();
   vi.unstubAllGlobals();
 });

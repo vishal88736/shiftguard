@@ -4,7 +4,7 @@ An overnight maintenance crew for a trusted external TypeScript repository. Shif
 
 ## Open the shift desk
 
-Run `npm ci --ignore-scripts` followed by `npm run ui`, then visit [the local desk](http://127.0.0.1:4317). Pip is the interactive night owl. Try clicking or focusing Pip and pressing Enter. The read-only desk refreshes the latest shift every ten seconds. Use Activity to follow handoffs, Drafts for reviewed links, Approvals for blocked work and Morning report for the Markdown handover. A fresh checkout shows an empty desk. No API credentials are required to view it. Keep the server on loopback.
+Run `npm ci --ignore-scripts` followed by `npm run ui`, then visit [the homepage](http://127.0.0.1:4317) or go straight to [the shift desk](http://127.0.0.1:4317/desk). Pip is the interactive night owl. Try clicking or focusing Pip and pressing Enter. The read-only desk refreshes the latest shift every ten seconds. Use Activity to follow handoffs, Drafts for reviewed links, Approvals for blocked work and Morning report for the Markdown handover. A fresh checkout shows an empty desk. No API credentials are required to view it. Keep the server on loopback.
 
 ## Tool disclosure
 

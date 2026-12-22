@@ -17,7 +17,7 @@
       crossorigin
     />
     <link rel="stylesheet" href="/style.css" />
-    <script type="module" src="/desk.js"></script>
+    <script type="module" src="/home.js"></script>
   </head>
   <body>
     <a href="#main" class="skip">Skip to content</a>
@@ -76,7 +76,7 @@
           ><img width="40" height="40" src="/mark.svg" alt="" />ShiftGuard</a
         >
         <nav aria-label="Main">
-          <a href="#desk">Shift desk</a><a href="#crew">How it works</a
+          <a href="/desk">Shift desk</a><a href="#crew">How it works</a
           ><a href="#morning">Morning report</a>
         </nav>
         <a class="github" href="https://github.com/vishal88736/shiftguard"
@@ -100,8 +100,8 @@
               pull requests for your morning review.
             </p>
             <div class="buttons">
-              <a class="btn solid" href="#desk"
-                >See the crew at work
+              <a class="btn solid" href="/desk"
+                >Open shift desk
                 <svg aria-hidden="true"><use href="#arrow" /></svg
               ></a>
               <button class="btn outline" id="setup">
@@ -492,60 +492,6 @@
       </main>
     </div>
     <div class="wrap lower">
-      <section id="desk" aria-labelledby="desk-title">
-        <div class="section-head">
-          <div>
-            <p class="label">Operations</p>
-            <h2 id="desk-title">Shift desk</h2>
-          </div>
-          <span class="status" role="status" id="state">Connecting…</span>
-        </div>
-        <div class="console">
-          <div class="toolbar">
-            <strong id="repo">Local workspace</strong>
-            <div class="filters" role="group" aria-label="Filter recorded work">
-              <button data-filter="activity" aria-pressed="true">
-                Activity
-              </button>
-              <button data-filter="drafts" aria-pressed="false">
-                Drafts <span id="draft-count">—</span>
-              </button>
-              <button data-filter="review" aria-pressed="false">
-                Approvals <span id="approval-count">—</span>
-              </button>
-            </div>
-          </div>
-          <div class="work">
-            <ol id="events">
-              <li>Checking the local shift journal…</li>
-            </ol>
-            <aside>
-              <h3>On this shift</h3>
-              <dl>
-                <div>
-                  <dt>Cycles</dt>
-                  <dd id="cycles">—</dd>
-                </div>
-                <div>
-                  <dt>Latest gate</dt>
-                  <dd id="gate">—</dd>
-                </div>
-                <div>
-                  <dt>Reverted</dt>
-                  <dd id="reverted">—</dd>
-                </div>
-                <div>
-                  <dt>Next check</dt>
-                  <dd id="next">—</dd>
-                </div>
-              </dl>
-            </aside>
-          </div>
-          <div class="console-foot">
-            <span id="stamp"></span><button id="refresh">Refresh</button>
-          </div>
-        </div>
-      </section>
       <section id="crew" aria-labelledby="crew-title">
         <p class="label">How it works</p>
         <h2 id="crew-title">From finding to first draft</h2>
@@ -592,9 +538,9 @@
             handover.
           </p>
         </div>
-        <button id="handover" class="btn solid">
-          <svg aria-hidden="true"><use href="#book" /></svg>View handover
-        </button>
+        <a href="/desk#report" class="btn solid"
+          ><svg aria-hidden="true"><use href="#book" /></svg>View handover</a
+        >
       </section>
       <footer>
         <a href="#" class="brand"
@@ -632,18 +578,6 @@ npm run shift:start</pre>
         href="https://github.com/vishal88736/shiftguard#setup"
         >Full setup guide <svg aria-hidden="true"><use href="#out" /></svg
       ></a>
-    </dialog>
-    <dialog id="summary" aria-labelledby="summary-title">
-      <form method="dialog">
-        <button aria-label="Close report">
-          <svg aria-hidden="true"><use href="#close" /></svg>
-        </button>
-      </form>
-      <h2 id="summary-title">Morning report</h2>
-      <pre id="report-text"></pre>
-      <a href="/morning-report.md" download class="btn solid" id="download"
-        >Download Markdown</a
-      >
     </dialog>
   </body>
 </html>

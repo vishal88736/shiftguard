@@ -7,7 +7,12 @@ import { readFileSync, existsSync } from "node:fs";
 import { read, statePath } from "./state/checkpoint.js";
 import { approvals, redact } from "./state/journal.js";
 import type { ApprovalItem, Checkpoint, JournalEvent } from "./types.js";
-const assets = new Map([
+const assets = new Map<string, readonly [string, string]>([
+  ["/desk", ["web/desk.html", "text/html; charset=utf-8"]],
+  ["/desk/", ["web/desk.html", "text/html; charset=utf-8"]],
+  ["/home.js", ["dist/web/home.js", "text/javascript; charset=utf-8"]],
+  ["/elements.js", ["dist/web/elements.js", "text/javascript; charset=utf-8"]],
+  ["/workspace.css", ["web/workspace.css", "text/css; charset=utf-8"]],
   ["/", ["web/index.html", "text/html; charset=utf-8"]],
   ["/style.css", ["web/style.css", "text/css; charset=utf-8"]],
   ["/desk.js", ["dist/web/desk.js", "text/javascript; charset=utf-8"]],
@@ -72,6 +77,7 @@ export function buildDesk() {
   );
   return {
     mode,
+    file: checkpoint?.tasks.find((task) => task.id === checkpoint.active)?.file,
     repo: rows.find((e) => e.event === "START")?.detail,
     next:
       mode === "running" &&
@@ -116,7 +122,7 @@ function serve(path: string, res: ServerResponse) {
       return;
     }
   }
-  const asset = assets.get(path as Parameters<typeof assets.get>[0]);
+  const asset = assets.get(path);
   if (!asset) {
     res.writeHead(404).end();
     return;

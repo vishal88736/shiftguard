@@ -1,12 +1,5 @@
 import type { ShiftView } from "../src/desk.js";
-function get<T extends HTMLElement = HTMLElement>(id: string) {
-  const node = document.getElementById(id);
-  if (!node) throw Error("Missing " + id);
-  return node as T;
-}
-function text(id: string, value: string | number) {
-  get(id).textContent = String(value);
-}
+import { get, text } from "./elements.js";
 const clock = new Intl.DateTimeFormat(undefined, {
   hour: "2-digit",
   minute: "2-digit",
@@ -116,7 +109,56 @@ function render() {
   );
   rows.replaceChildren(...list);
 }
+const stages = ["scout", "policy", "fixer", "verifier"];
+function showJob(view?: ShiftView) {
+  const latest = view?.activity.at(0);
+  const working = view?.mode === "running" && !view.next;
+  const active = working
+    ? view.activity.find(
+        (e) => e.event === "HANDOFF" && e.cycle === latest?.cycle,
+      )?.detail
+    : undefined;
+  for (const stage of stages) {
+    const item = get("stage-" + stage);
+    if (stage === active) item.setAttribute("aria-current", "step");
+    else item.removeAttribute("aria-current");
+  }
+  if (!view) {
+    text("current", "Connection lost");
+    text("progress", "Refresh to reconnect.");
+    return;
+  }
+  const progress = {
+    idle: [
+      "Ready for a shift",
+      "Run npm run shift:start in your terminal to begin.",
+    ],
+    interrupted: [
+      "Shift interrupted",
+      "Restart the runner to resume from the last checkpoint.",
+    ],
+    finished: [
+      "Shift complete",
+      "Review the draft pull requests and decisions below.",
+    ],
+    running: ["Between cycles", "The next check is scheduled automatically."],
+  };
+  const [title, detail] = progress[view.mode];
+  text(
+    "current",
+    working && latest ? (labels[latest.event] ?? latest.event) : title!,
+  );
+  text(
+    "progress",
+    working && latest
+      ? [view.file, latest.step.replaceAll("_", " "), latest.detail]
+          .filter(Boolean)
+          .join(" · ")
+      : detail!,
+  );
+}
 function draw(view: ShiftView) {
+  showJob(view);
   desk = view;
   get("state").dataset.state = view.mode;
   text("state", states[view.mode]);
@@ -141,6 +183,7 @@ async function refresh() {
     draw((await r.json()) as ShiftView);
   } catch {
     desk = undefined;
+    showJob();
     get("state").dataset.state = "offline";
     text("state", "Offline");
     for (const id of [
@@ -167,9 +210,6 @@ for (const button of filters)
     rows.scrollTop = 0;
   });
 get("refresh").addEventListener("click", refresh);
-get("setup").addEventListener("click", () =>
-  get<HTMLDialogElement>("guide").showModal(),
-);
 get("handover").addEventListener("click", async () => {
   get<HTMLDialogElement>("summary").showModal();
   text("report-text", "Checking for this shift’s report…");
@@ -190,41 +230,11 @@ get("handover").addEventListener("click", async () => {
     );
   }
 });
-const pip = get("pip");
-const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-let greeting = 0;
-let timer = 0;
-pip.addEventListener("click", () => {
-  const lines = [
-    "Hi! I’m Pip.",
-    "I keep an eye on the queue.",
-    "Drafts only. You decide what ships.",
-  ];
-  if (desk?.mode === "running")
-    lines.push("Watching cycle " + desk.cycles + ".");
-  text("pip-line", lines[greeting++ % lines.length]!);
-  pip.classList.add("greet");
-  window.clearTimeout(timer);
-  timer = window.setTimeout(() => {
-    pip.classList.remove("greet");
-    text("pip-line", "");
-  }, 2300);
-});
-document.addEventListener(
-  "pointermove",
-  (event) => {
-    if (reduce.matches || event.pointerType === "touch") return;
-    const b = pip.getBoundingClientRect();
-    if (b.bottom < 0) return;
-    const dx = event.clientX - b.left - b.width / 2,
-      dy = event.clientY - b.top - b.height * 0.46;
-    const scale = 8 / Math.max(90, Math.hypot(dx, dy));
-    pip.style.setProperty("--look-x", dx * scale + "px");
-    pip.style.setProperty("--look-y", dy * scale + "px");
-  },
-  { passive: true },
-);
-void refresh();
+async function openDesk() {
+  await refresh();
+  if (location.hash === "#report") get("handover").click();
+}
+void openDesk();
 window.setInterval(() => {
   if (!document.hidden) void refresh();
 }, 10000);

@@ -5,7 +5,7 @@ import {
 } from "node:http";
 import { readFileSync, existsSync } from "node:fs";
 import { read, statePath } from "./state/checkpoint.js";
-import { approvals, redact } from "./state/journal.js";
+import { approvals, redact, latestEvents } from "./state/journal.js";
 import type { ApprovalItem, Checkpoint, JournalEvent } from "./types.js";
 const assets = new Map<string, readonly [string, string]>([
   ["/desk", ["web/desk.html", "text/html; charset=utf-8"]],
@@ -35,18 +35,6 @@ function ownerAlive() {
   } catch {
     return false;
   }
-}
-export function latestEvents() {
-  const path = "runs/night-shift.jsonl";
-  if (!existsSync(path)) return [];
-  const data = readFileSync(path, "utf8");
-  const rows = data
-    .slice(0, data.lastIndexOf("\n") + 1)
-    .split("\n")
-    .filter(Boolean)
-    .map((line) => JSON.parse(line) as JournalEvent);
-  const id = rows.at(-1)?.shift;
-  return rows.filter((row) => row.shift === id);
 }
 function status(
   latest?: JournalEvent,

@@ -1,4 +1,4 @@
-import { appendFileSync, mkdirSync } from "node:fs";
+import { appendFileSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 import { atomic, read } from "./checkpoint.js";
 import type { Checkpoint, ApprovalItem, JournalEvent, Task } from "../types.js";
 export function redact(value: string) {
@@ -66,4 +66,17 @@ export function queue(c: Checkpoint, t: Task, reason: string) {
     });
   atomic(approvals, list);
   log(c, t.status, t.file + " " + reason);
+}
+
+export function latestEvents() {
+  const path = "runs/night-shift.jsonl";
+  if (!existsSync(path)) return [];
+  const data = readFileSync(path, "utf8");
+  const rows = data
+    .slice(0, data.lastIndexOf("\n") + 1)
+    .split("\n")
+    .filter(Boolean)
+    .map((line) => JSON.parse(line) as JournalEvent);
+  const id = rows.at(-1)?.shift;
+  return rows.filter((row) => row.shift === id);
 }

@@ -23,7 +23,11 @@ export async function fix(
     if (!r) {
       t.intent = "worker";
       save(c);
-      log(c, "TIRION_CALL", "attempt " + (i + 1));
+      log(
+        c,
+        "TIRION_CALL",
+        [t.file, t.rule, "attempt", i + 1].filter(Boolean).join(" "),
+      );
       r = await worker();
       atomic(receipt, r);
     }

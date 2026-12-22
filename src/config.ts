@@ -26,7 +26,7 @@ export function compile(text: string): ShiftPolicy {
   };
 }
 export function config(): Settings {
-  if (existsSync(".env")) process.loadEnvFile();
+  if (!process.env.VITEST && existsSync(".env")) process.loadEnvFile();
   const env = process.env;
   if (env.AUTO_MERGE && env.AUTO_MERGE !== "false")
     throw Error("Auto merge forbidden");

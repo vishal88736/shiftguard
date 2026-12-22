@@ -19,7 +19,15 @@ export async function scout(s: Settings, c: Checkpoint) {
   c.baseline = await checks(s.repo, c);
   log(c, "SONAR_MAIN", await gate(s));
   const found: Task[] = [];
-  function add(key: string, file: string, evidence: string, reason?: string) {
+  function add(
+    key: string,
+    file: string,
+    evidence: string,
+    reason?: string,
+    line?: number,
+    rule?: string,
+    priority = 0,
+  ) {
     const id = createHash("sha256")
       .update(s.slug + ":" + key)
       .digest("hex")
@@ -29,6 +37,9 @@ export async function scout(s: Settings, c: Checkpoint) {
       id,
       file,
       evidence: redact(evidence),
+      line,
+      rule,
+      priority,
       reason: blocked,
       status: "PENDING",
       done: [],
@@ -40,8 +51,9 @@ export async function scout(s: Settings, c: Checkpoint) {
       failure.match(/(?:src|lib)\/[\w/.-]+\.[jt]sx?/)?.[0] ?? "unknown",
       failure,
     );
-  log(c, "SONAR_DISCOVERY", s.key);
-  for (const i of await issues(s)) {
+  const open = await issues(s);
+  log(c, "SONAR_DISCOVERY", s.key + " • " + open.length + " open");
+  for (const i of open) {
     const safe =
       i.type === "CODE_SMELL" &&
       ["MINOR", "INFO", "MAJOR"].includes(i.severity);
@@ -50,9 +62,15 @@ export async function scout(s: Settings, c: Checkpoint) {
       i.component.slice(s.key.length + 1),
       [i.rule, i.line, i.message, ...c.baseline].join(" "),
       safe ? "" : "sensitive or high severity finding",
+      i.line,
+      i.rule,
+      ["INFO", "MINOR", "MAJOR"].indexOf(i.severity) + 1,
     );
   }
   return found.sort(
-    (a, b) => Number(Boolean(a.reason)) - Number(Boolean(b.reason)),
+    (a, b) =>
+      Number(Boolean(a.reason)) - Number(Boolean(b.reason)) ||
+      (a.priority ?? 0) - (b.priority ?? 0) ||
+      a.id.localeCompare(b.id),
   );
 }

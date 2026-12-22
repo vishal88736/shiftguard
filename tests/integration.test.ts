@@ -75,7 +75,7 @@ async function target(repo: string, dir: string) {
   await git(dir, "init", "--bare", "remote.git");
   binary(
     dir + "/bin/tirion",
-    "require('node:fs').writeFileSync('a.ts','new\\n');console.log(JSON.stringify({exit_classification:'success',usage:{total_tokens:7}}))",
+    "require('node:fs').writeFileSync('a.ts','new\\n');console.log(JSON.stringify({exit_classification:'success',outcome:{status:'completed'},permissions:{mode:'fail-on-ask',denied:0},usage:{session:{input_tokens:5,output_tokens:2}}}))",
   );
   binary(
     dir + "/bin/gh",

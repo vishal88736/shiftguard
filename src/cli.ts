@@ -3,7 +3,7 @@ import { config } from "./config.js";
 import { schedule } from "./omega/scheduler.js";
 import { report } from "./report.js";
 import { run, validate } from "./tools/git.js";
-import { gate } from "./tools/sonar.js";
+import { gate, issues } from "./tools/sonar.js";
 import { redact } from "./state/journal.js";
 import type { Settings } from "./types.js";
 async function doctor(s: Settings) {
@@ -35,14 +35,28 @@ async function doctor(s: Settings) {
           "--prompt-permission-mode",
         ])
           if (!r.out.includes(flag)) throw Error("Missing " + flag);
-      if (args[0] === "doctor") JSON.parse(r.out);
+      if (args[0] === "doctor" && JSON.parse(r.out)?.data?.ok !== true)
+        throw Error("Tirion reported an unhealthy installation");
     });
   }
   await check("target", () => validate(s));
+  if (process.env.TIRION_BUILD_PROVIDER_PROFILE === "ollama") {
+    await check("local Ollama model", async () => {
+      const res = await fetch("http://127.0.0.1:11434/api/show", {
+        method: "POST",
+        redirect: "error",
+        signal: AbortSignal.timeout(8000),
+        body: JSON.stringify({ model: process.env.TIRION_BUILD_BASE_MODEL }),
+      });
+      if (!res.ok) throw Error("Configured Ollama model unavailable");
+      await res.arrayBuffer();
+    });
+  }
   await check("SonarQube", async () => {
     if (!s.token || !s.key)
       throw Error("Set SONAR_TOKEN and TARGET_SONAR_PROJECT_KEY");
     console.log("Gate", await gate(s));
+    console.log("Open issues", (await issues(s)).length);
   });
   return ready;
 }
@@ -58,9 +72,10 @@ async function main() {
       return;
     case "report":
       return report();
+    case "shift:once":
     case "shift:start":
       if (!(await doctor(s))) throw Error("Preflight incomplete");
-      return schedule(s);
+      return schedule(s, process.argv[2] === "shift:once");
     default:
       throw Error("Unknown command");
   }

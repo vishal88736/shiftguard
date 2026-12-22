@@ -14,6 +14,8 @@ export function risk(file: string, p: ShiftPolicy) {
     )
   )
     return "protected path";
+  if (/(?:^|[./_-])(?:specs?|tests?|__tests__)(?:$|[./_-])/.test(path))
+    return "test edit requires review";
   if (
     p.protected.some((prefix) =>
       ("/" + path).includes("/" + prefix.toLowerCase()),

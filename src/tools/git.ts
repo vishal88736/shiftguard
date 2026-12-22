@@ -9,9 +9,11 @@ export function run(
   args: string[],
   cwd = process.cwd(),
   timeout = 120000,
+  extra: NodeJS.ProcessEnv = {},
 ) {
   const env = {
     ...process.env,
+    ...extra,
     GIT_TERMINAL_PROMPT: "0",
     GH_PROMPT_DISABLED: "1",
     CI: "true",
@@ -212,7 +214,12 @@ export async function draft(s: Settings, c: Checkpoint, t: Task) {
     t.intent = "commit";
     save(c);
     if ((await git(dir, "rev-parse", "HEAD")) === c.base)
-      await git(dir, "commit", "-m", "fix: resolve " + t.id);
+      await git(
+        dir,
+        "commit",
+        "-m",
+        "fix: address " + (t.rule ?? t.id) + " in " + t.file,
+      );
     t.sha = await git(dir, "rev-parse", "HEAD");
     save(c);
   }
@@ -246,9 +253,12 @@ export async function draft(s: Settings, c: Checkpoint, t: Task) {
       ...args,
       "--draft",
       "--title",
-      "ShiftGuard repair " + t.id,
+      "ShiftGuard · " + (t.rule ?? t.id) + " in " + t.file,
       "--body",
-      "Automated candidate. Review required.",
+      "Tirion prepared a maintenance change in " +
+        t.file +
+        ". Local lint, types and tests passed. Review the diff and the SonarQube PR gate before merging.\n\nShiftGuard task " +
+        t.id,
     ]));
   t.pr = Number(t.url.split("/").at(-1));
   if (!Number.isSafeInteger(t.pr) || !t.pr) throw Error("Invalid PR receipt");

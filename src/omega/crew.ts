@@ -41,7 +41,7 @@ async function finish(c: Checkpoint, t: Task, s: Settings, p: Ports) {
   log(
     c,
     t.status,
-    [t.file, t.reason, t.sha, t.url, t.gate].filter(Boolean).join(" "),
+    [t.file, t.rule, t.reason, t.sha, t.url, t.gate].filter(Boolean).join(" "),
   );
 }
 async function execute(
@@ -55,11 +55,15 @@ async function execute(
     case "classify": {
       const blocked = t.reason || risk(t.file, s.policy);
       if (blocked) queue(c, t, blocked);
-      else t.status = "IN_PROGRESS";
+      else {
+        t.status = "IN_PROGRESS";
+        log(c, "ALLOW", [t.file, t.evidence].join(" "));
+      }
       break;
     }
     case "create_worktree":
       await p.prepare(s, c, t);
+      log(c, "WORKTREE", t.branch);
       break;
     case "invoke_tirion":
       await fix(c, t, () => p.tirion(t));
@@ -74,6 +78,7 @@ async function execute(
     }
     case "verify_local":
       await p.local(c, t);
+      log(c, "LOCAL_VERIFIED", t.file);
       break;
     case "verify_sonar":
       await p.verify(s, c, t);
@@ -96,6 +101,12 @@ async function discover(
       if (!seen.has(task.id) && !c.tasks.some((t) => t.id === task.id))
         c.tasks.push(task);
     c.discovered = true;
+    log(
+      c,
+      "DISCOVERED",
+      String(c.tasks.filter((t) => t.status === "PENDING").length) +
+        " new tasks",
+    );
   }
   if (!c.active) {
     c.active =

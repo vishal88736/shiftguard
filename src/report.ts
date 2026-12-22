@@ -1,6 +1,6 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { writeFileSync, renameSync } from "node:fs";
 import { read } from "./state/checkpoint.js";
-import { approvals } from "./state/journal.js";
+import { approvals, latestEvents } from "./state/journal.js";
 import type { JournalEvent, ApprovalItem } from "./types.js";
 async function summary(counts: string) {
   const model = process.env.GEMMA_MODEL;
@@ -9,12 +9,12 @@ async function summary(counts: string) {
     const res = await fetch("http://127.0.0.1:11434/api/generate", {
       method: "POST",
       redirect: "error",
-      signal: AbortSignal.timeout(12000),
+      signal: AbortSignal.timeout(30000),
       body: JSON.stringify({
         model,
         think: false,
         stream: false,
-        options: { num_predict: 40 },
+        options: { num_predict: 64, num_ctx: 2048 },
         prompt:
           "Suggest a single next review action in plain English under 90 characters. Do not include numbers or claims. Aggregate data: " +
           counts,
@@ -29,77 +29,149 @@ async function summary(counts: string) {
     return "";
   }
 }
+
+function total(events: JournalEvent[], key: "cost" | "tokens") {
+  const results = events.filter((e) => e.event === "TIRION_RESULT");
+  const calls = events.filter((e) => e.event === "TIRION_CALL");
+  if (
+    !results.length ||
+    results.length !== calls.length ||
+    results.some((e) => e[key] === undefined)
+  )
+    return "unavailable";
+  return String(results.reduce((n, e) => n + (e[key] ?? 0), 0));
+}
+function plain(value: string) {
+  return value.replaceAll(/[<>\x60[\]\\*_!|]/g, (s) => "\\" + s);
+}
+function format(row: JournalEvent) {
+  const pr = row.detail.match(
+    /https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/pull\/(\d+)/,
+  );
+  const link = pr ? " [PR #" + pr[1] + "](" + pr[0] + ")" : "";
+  const text = plain(pr ? row.detail.replace(pr[0], "").trim() : row.detail);
+  return "- " + row.at + " · " + row.event + " · " + text + link;
+}
+function section(title: string, lines: string[]) {
+  return [
+    "## " + title,
+    "",
+    ...(lines.length ? lines : ["None recorded."]),
+    "",
+  ];
+}
+function handover(events: JournalEvent[], items: ApprovalItem[]) {
+  const first = events[0]!;
+  const last = events.at(-1)!;
+  const of = (...kinds: string[]) =>
+    events.filter((e) => kinds.includes(e.event));
+  const drafts = of("VERIFIED");
+  const counts =
+    drafts.length +
+    " verified drafts · " +
+    of("REVERTED").length +
+    " reverted · " +
+    items.length +
+    " awaiting review";
+  const span = ((Date.parse(last.at) - Date.parse(first.at)) / 60000).toFixed(
+    1,
+  );
+  const cycles = new Set(of("CYCLE").map((e) => e.cycle)).size;
+  const status = last.event === "FINISHED" ? "Finished" : "Incomplete";
+  const gate = of("SONAR_MAIN").at(-1)?.detail ?? "unavailable";
+  const checks = of("CHECK");
+  const passed = checks.filter((e) => e.detail.endsWith(" exit 0")).length;
+  const usage =
+    "Tokens " +
+    total(events, "tokens") +
+    " · Estimated USD " +
+    total(events, "cost");
+  const top = [
+    "# Good morning from ShiftGuard",
+    "",
+    "**" + counts + "**",
+    "",
+    status +
+      " · " +
+      plain(of("START")[0]?.detail ?? "Unknown target") +
+      " · " +
+      cycles +
+      " cycles · " +
+      span +
+      " minutes between first and last event",
+    "",
+    "Latest main gate **" +
+      plain(gate) +
+      "** · Local checks passed " +
+      passed +
+      "/" +
+      checks.length +
+      " · " +
+      of("RECOVERY").length +
+      " recoveries",
+    "",
+    usage,
+    "",
+  ];
+  const details = [
+    ...section("Drafts ready for your first coffee", drafts.map(format)),
+    ...section(
+      "Waiting for your call",
+      items.map(
+        (a) =>
+          "- " +
+          plain(a.file) +
+          " · " +
+          plain(a.reason) +
+          " · " +
+          a.at +
+          " · " +
+          a.id,
+      ),
+    ),
+    ...section(
+      "Failures and reversions",
+      of("FAILURE", "REVERTED", "CYCLE_ERROR").map(format),
+    ),
+    ...section("Interruptions and restarts", of("RECOVERY").map(format)),
+    "## Shift record",
+    "",
+    "Shift " + first.shift,
+    "",
+    first.at + " to " + last.at,
+    "",
+    "<details><summary>Cycles, local checks and SonarQube gates</summary>",
+    "",
+    ...of(
+      "CYCLE",
+      "CHECK",
+      "SONAR_MAIN",
+      "SONAR_DISCOVERY",
+      "DRAFT",
+      "SONAR_PR",
+      "NO_ACTIONABLE_TASKS",
+    ).map(format),
+    "",
+    "</details>",
+    "",
+  ];
+  return { counts, top, details };
+}
 export async function report() {
-  const rows = readFileSync("runs/night-shift.jsonl", "utf8")
-    .trimEnd()
-    .split("\n")
-    .map((line) => JSON.parse(line) as JournalEvent);
-  const shift = rows.at(-1)?.shift;
-  const events = rows.filter((r) => r.shift === shift);
+  const events = latestEvents();
+  const shift = events.at(-1)?.shift;
+  if (!shift) throw Error("No shift recorded");
   const items = read<ApprovalItem[]>(approvals, []).filter(
     (a) => a.shift === shift,
   );
-  const verified = new Set(
-    events.filter((e) => e.event === "VERIFIED").map((e) => e.task),
-  );
-  const counts =
-    verified.size + " verified drafts, " + items.length + " approvals";
-  const result = events.filter((e) => e.event === "TIRION_RESULT");
-  function total(key: "cost" | "tokens") {
-    if (
-      !result.length ||
-      result.length !==
-        events.filter((e) => e.event === "TIRION_CALL").length ||
-      result.some((e) => e[key] === undefined)
-    )
-      return "unavailable";
-    return result.reduce((n, e) => n + (e[key] ?? 0), 0);
-  }
-  function section(title: string, kinds: string[]) {
-    const lines = events
-      .filter((e) => kinds.includes(e.event))
-      .map((e) => "- " + [e.at, e.task, e.event, e.detail].join(" "));
-    return ["## " + title, ...(lines.length ? lines : ["None recorded."]), ""];
-  }
-  const handover = [
-    "# ShiftGuard morning report",
-    "",
-    counts,
-    "Recorded span (minutes) " +
-      (
-        (Date.parse(events.at(-1)!.at) - Date.parse(events[0]!.at)) /
-        60000
-      ).toFixed(1),
-    "Cycles observed " +
-      new Set(events.filter((e) => e.event === "CYCLE").map((e) => e.cycle))
-        .size,
-    "Shift " + shift,
-    "First event " + events[0]?.at,
-    "Last event " + events.at(-1)?.at,
-    "Status " +
-      (events.some((e) => e.event === "FINISHED") ? "finished" : "incomplete"),
-    "Tokens " + total("tokens") + " · USD " + total("cost"),
-    await summary(counts),
-    "",
-    ...section("Verified draft PRs", ["VERIFIED"]),
-    ...section("Failures and reversions", [
-      "FAILURE",
-      "REVERTED",
-      "CYCLE_ERROR",
-    ]),
-    "## Decisions needed",
-    ...items.map(
-      (a) => "- " + a.at + " " + a.id + " " + a.file + " " + a.reason,
-    ),
-    "",
-    ...section("Recovery", ["RECOVERY"]),
-    ...section("SonarQube", ["SONAR_MAIN", "SONAR_PR"]),
-    ...section("Cycles and local checks", [
-      "CYCLE",
-      "CHECK",
-      "NO_ACTIONABLE_TASKS",
-    ]),
-  ];
-  writeFileSync("runs/morning-report.md", handover.join("\n"));
-  console.log("runs/morning-report.md");
+  const { counts, top, details } = handover(events, items);
+  const advice = await summary(counts);
+  const lines = advice
+    ? [...top, advice, "", ...details]
+    : [...top, ...details];
+  const path = "runs/morning-report.md";
+  const temp = path + "." + process.pid;
+  writeFileSync(temp, lines.join("\n"), { mode: 0o600, flush: true });
+  renameSync(temp, path);
+  console.log(path);
 }

@@ -18,6 +18,9 @@ export interface Task {
   id: string;
   file: string;
   evidence: string;
+  line?: number;
+  rule?: string;
+  priority?: number;
   status:
     | "PENDING"
     | "IN_PROGRESS"

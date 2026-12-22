@@ -52,7 +52,11 @@ const labels: Record<string, string> = {
   PENDING_APPROVAL: "Review required",
   NO_ACTIONABLE_TASKS: "No safe task this cycle",
   CYCLE_ERROR: "Cycle error",
-  SONAR_DISCOVERY: "Finding issues",
+  SONAR_DISCOVERY: "SonarQube findings",
+  DISCOVERED: "New tasks",
+  ALLOW: "Policy passed",
+  LOCAL_VERIFIED: "Local checks passed",
+  WORKTREE: "Worktree ready",
 };
 function empty(title: string, detail: string) {
   const li = document.createElement("li");

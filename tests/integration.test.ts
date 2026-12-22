@@ -10,7 +10,7 @@ import {
 import { tmpdir } from "node:os";
 import { config } from "../src/config.js";
 import { git, tree, validate, run } from "../src/tools/git.js";
-import { gate } from "../src/tools/sonar.js";
+import { baseline, gate } from "../src/tools/sonar.js";
 import { restore, cycle, schedule } from "../src/omega/scheduler.js";
 import { live } from "../src/omega/crew.js";
 import { report } from "../src/report.js";
@@ -167,6 +167,10 @@ it("recovers an empty shift, reports errors and skips an uncertain worker", asyn
         .mockResolvedValue({ kind: "ok" }),
     );
     expect(retry.attempts).toBe(2);
+    vi.stubGlobal("fetch", async () =>
+      Response.json({ projectStatus: { status: "NONE" } }),
+    );
+    await expect(baseline(s)).rejects.toThrow("no completed main quality gate");
     vi.stubGlobal("fetch", async () => new Response("", { status: 401 }));
     await expect(gate(s)).rejects.toThrow("401");
     await expect(run("missing-fixture-executable", [])).rejects.toThrow();

@@ -43,6 +43,14 @@ export async function issues(s: Settings) {
   }
   return result;
 }
+export async function baseline(s: Settings) {
+  const status = await gate(s);
+  if (status !== "OK" && status !== "ERROR")
+    throw Error(
+      "Target has no completed main quality gate. Run its scanner first.",
+    );
+  return status;
+}
 export async function gate(s: Settings, pr?: number) {
   const data = await request<{ projectStatus: { status: string } }>(
     s,

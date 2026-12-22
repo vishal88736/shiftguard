@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import type { Settings, Checkpoint, Task } from "../types.js";
 import { git, run, validate } from "../tools/git.js";
-import { gate, issues } from "../tools/sonar.js";
+import { baseline, issues } from "../tools/sonar.js";
 import { log, redact } from "../state/journal.js";
 import { risk } from "./policy-gate.js";
 export async function checks(dir: string, c: Checkpoint) {
@@ -17,7 +17,7 @@ export async function scout(s: Settings, c: Checkpoint) {
   await validate(s);
   c.base = await git(s.repo, "rev-parse", "HEAD");
   c.baseline = await checks(s.repo, c);
-  log(c, "SONAR_MAIN", await gate(s));
+  log(c, "SONAR_MAIN", await baseline(s));
   const found: Task[] = [];
   function add(
     key: string,

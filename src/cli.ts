@@ -4,7 +4,7 @@ import { config } from "./config.js";
 import { schedule } from "./omega/scheduler.js";
 import { report } from "./report.js";
 import { run, validate } from "./tools/git.js";
-import { gate, issues } from "./tools/sonar.js";
+import { baseline, issues } from "./tools/sonar.js";
 import { redact } from "./state/journal.js";
 import type { Settings } from "./types.js";
 async function doctor(s: Settings) {
@@ -56,7 +56,7 @@ async function doctor(s: Settings) {
   await check("SonarQube", async () => {
     if (!s.token || !s.key)
       throw Error("Set SONAR_TOKEN and TARGET_SONAR_PROJECT_KEY");
-    console.log("Gate", await gate(s));
+    console.log("Gate", await baseline(s));
     console.log("Open issues", (await issues(s)).length);
   });
   return ready;

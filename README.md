@@ -2,9 +2,13 @@
 
 An overnight maintenance crew for a trusted external TypeScript repository. ShiftGuard checks real findings, prepares small repairs in Git worktrees and leaves successful candidates as **drafts**. It never merges.
 
+## Open the shift desk
+
+Run `npm ci --ignore-scripts` followed by `npm run ui`, then visit [the local desk](http://127.0.0.1:4317). Pip is the interactive night owl. Try clicking or focusing Pip and pressing Enter. The read-only desk refreshes the latest shift every ten seconds. Use Activity to follow handoffs, Drafts for reviewed links, Approvals for blocked work and Morning report for the Markdown handover. A fresh checkout shows an empty desk. No API credentials are required to view it. Keep the server on loopback.
+
 ## Tool disclosure
 
-Codex CLI scaffolded this greenfield project and implemented the initial workflow, adapters, recovery harness and tests. Tirion is the designated primary coding agent for further development and the only production repair worker. It was unavailable during bootstrap. Record actual Tirion development and live verification before claiming competition readiness. Local Ollama Gemma (gemma4:e4b) helped with report wording and can suggest a review action from aggregate counts only. It has no policy or execution authority.
+Tirion is the coding worker and was used locally with Ollama Gemma to fix the [three workflow findings](https://github.com/vishal88736/shiftguard/commit/974cc66) from SonarQube Cloud. The recorded edit landed before the session timed out. The diff was reviewed and verified independently. Codex CLI scaffolded the project, implemented the initial Omega workflow, tools, recovery harness and tests, and built the local interface with the UI/UX Pro Max skill. Local Gemma can also suggest a review action from aggregate counts. It has no policy or execution authority.
 
 ## Setup
 
@@ -12,7 +16,7 @@ Use Linux, Node 22.18+ and npm, Git with a configured commit identity and nonint
 
 ```sh
 cd ~/shiftguard
-npm ci
+npm ci --ignore-scripts
 cp -n .env.example .env
 chmod 600 .env
 gh auth status

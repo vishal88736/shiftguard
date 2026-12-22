@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ShiftGuard — Your repo’s night shift</title>
+    <meta
+      name="description"
+      content="Follow your overnight code maintenance crew. See what ran, review draft pull requests and take the morning handover."
+    />
+    <link rel="icon" href="/mark.svg" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/jakarta.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/desk.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="git" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.33-1.3-1.69-1.3-1.69-1.05-.71.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.39.96.1-.75.4-1.27.74-1.56-2.58-.28-5.29-1.27-5.29-5.73 0-1.26.45-2.3 1.2-3.1-.12-.29-.52-1.47.12-3.06 0 0 .98-.32 3.2 1.19A11.24 11.24 0 0 1 12 6.32q1.5 0 2.91.39c2.22-1.51 3.2-1.19 3.2-1.19.64 1.59.24 2.77.12 3.06.75.8 1.2 1.84 1.2 3.1 0 4.47-2.72 5.44-5.3 5.73.42.36.79 1.06.79 2.14v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+        />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16m-7-7 7 7-7 7" />
+      </symbol>
+      <symbol id="out" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </symbol>
+      <symbol id="term" viewBox="0 0 24 24">
+        <path d="m4 6 6 6-6 6m9 0h7" />
+      </symbol>
+      <symbol id="clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l4 2" />
+      </symbol>
+      <symbol id="branch" viewBox="0 0 24 24">
+        <circle cx="6" cy="5" r="2.5" />
+        <circle cx="6" cy="19" r="2.5" />
+        <circle cx="18" cy="19" r="2.5" />
+        <path d="M6 7.5v9M18 16.5V9q0-4-4-4h-2m3-3-3 3 3 3" />
+      </symbol>
+      <symbol id="shield" viewBox="0 0 24 24">
+        <path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z" />
+        <path d="m8.5 12 2.3 2.4 4.9-5" />
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="7.5" />
+        <path d="m16 16 5 5" />
+      </symbol>
+      <symbol id="code" viewBox="0 0 24 24">
+        <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M6 18 18 6" />
+      </symbol>
+      <symbol id="moon" viewBox="0 0 24 24">
+        <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+        <path d="M17 2v6m-3-3h6" />
+      </symbol>
+      <symbol id="book" viewBox="0 0 24 24">
+        <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" />
+      </symbol>
+    </svg>
+    <div class="sky">
+      <header class="wrap">
+        <a href="#" class="brand"
+          ><img width="40" height="40" src="/mark.svg" alt="" />ShiftGuard</a
+        >
+        <nav aria-label="Main">
+          <a href="#desk">Shift desk</a><a href="#crew">How it works</a
+          ><a href="#morning">Morning report</a>
+        </nav>
+        <a class="github" href="https://github.com/vishal88736/shiftguard"
+          ><svg aria-hidden="true"><use href="#git" /></svg>GitHub<svg
+            class="tiny"
+            aria-hidden="true"
+          >
+            <use href="#out" /></svg
+        ></a>
+      </header>
+      <main id="main">
+        <section class="hero wrap" aria-labelledby="heading">
+          <div class="intro">
+            <p class="eyebrow">
+              <svg aria-hidden="true"><use href="#moon" /></svg>Overnight code
+              maintenance
+            </p>
+            <h1 id="heading">Your repo’s<br /><span>night shift.</span></h1>
+            <p class="lede">
+              ShiftGuard finds code issues, tests small fixes and leaves draft
+              pull requests for your morning review.
+            </p>
+            <div class="buttons">
+              <a class="btn solid" href="#desk"
+                >See the crew at work
+                <svg aria-hidden="true"><use href="#arrow" /></svg
+              ></a>
+              <button class="btn outline" id="setup">
+                <svg aria-hidden="true"><use href="#term" /></svg>Quick start
+              </button>
+            </div>
+          </div>
+          <div class="art">
+            <button
+              id="pip"
+              aria-label="Say hello to Pip, your night owl"
+              aria-describedby="pip-hint"
+            >
+              <svg
+                class="owl"
+                viewBox="0 0 640 540"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="sky" x2=".15" y2="1">
+                    <stop stop-color="#a5beff" />
+                    <stop offset="1" stop-color="#e5f2ff" />
+                  </linearGradient>
+                  <linearGradient id="coat" x2=".3" y2="1">
+                    <stop stop-color="#3652b2" />
+                    <stop offset="1" stop-color="#14224d" />
+                  </linearGradient>
+                  <linearGradient id="plume" x2=".25" y2="1">
+                    <stop stop-color="#456bea" />
+                    <stop offset=".76" stop-color="#2c46a3" />
+                    <stop offset="1" stop-color="#243579" />
+                  </linearGradient>
+                  <linearGradient id="feather" x2=".3" y2="1">
+                    <stop stop-color="#fffdfa" />
+                    <stop offset="1" stop-color="#e2e7ff" />
+                  </linearGradient>
+                  <linearGradient id="metal" x2=".35" y2="1">
+                    <stop stop-color="#526387" />
+                    <stop offset="1" stop-color="#283453" />
+                  </linearGradient>
+                  <linearGradient id="amber" x2="0" y2="1">
+                    <stop stop-color="#ffe58e" />
+                    <stop offset="1" stop-color="#ffae39" />
+                  </linearGradient>
+                  <radialGradient id="iris">
+                    <stop stop-color="#fff4c4" />
+                    <stop offset="1" stop-color="#ffb84b" />
+                  </radialGradient>
+                  <clipPath id="horizon">
+                    <path d="M78 465V300a251 251 0 0 1 502 0v165Z" />
+                  </clipPath>
+                  <g id="star">
+                    <path d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12Z" />
+                  </g>
+                  <g id="eye">
+                    <circle
+                      r="51"
+                      fill="url(#iris)"
+                      stroke="#15214b"
+                      stroke-width="6"
+                    />
+                    <g class="look">
+                      <circle r="36" fill="#101a39" />
+                      <circle cx="-12" cy="-14" r="10" fill="#fff" />
+                      <circle cx="15" cy="11" r="4" fill="#bfdaff" />
+                    </g>
+                  </g>
+                </defs>
+                <g clip-path="url(#horizon)">
+                  <path fill="url(#sky)" d="M0 0h640v477H0z" />
+                  <circle
+                    cx="435"
+                    cy="147"
+                    r="95"
+                    fill="#fdf3cd"
+                    opacity=".3"
+                  />
+                  <circle
+                    cx="435"
+                    cy="147"
+                    r="80"
+                    fill="#fff5d6"
+                    opacity=".5"
+                  />
+                  <circle cx="435" cy="147" r="67" fill="#fff8dc" />
+                  <path
+                    fill="#e3edff"
+                    d="M47 321q31-43 68-31 12-45 69-40L402 352Q511 195 616 245v210H38"
+                  />
+                  <path
+                    fill="#c2d4ff"
+                    d="M0 379q53-70 143-54l184 51 180-99q19-9 33-7l32 2 44-22v210H0"
+                  />
+                  <g fill="#9ab6ef">
+                    <path
+                      d="M64 453V355h29v-46h15v-13h12v13h11v23h15v-15h12v-7h10v7h24v136zm390 0V311h29v-36h18v-9h8v9h17v48h12v-31h28v38h19v123Z"
+                    />
+                    <path
+                      stroke="#9ab6ef"
+                      stroke-width="2"
+                      d="M114 309v-25m392 5v-42"
+                    />
+                  </g>
+                  <path
+                    d="M70 460V396h54v-23h21v-21h41v-12h58l171-28h53v52h22v-23h44v32h14v-12h42v99Z"
+                    fill="#7695dd"
+                  />
+                  <path
+                    stroke="#fff7d0"
+                    stroke-width="6"
+                    stroke-dasharray="6 10"
+                    d="M104 329v51m12-35v33m378-85v44m17-50v39m15 26v38m32-87v23m-3 45v30M89 412v32m73-73v31m-17-18v45"
+                  />
+                  <g fill="white">
+                    <use href="#star" x="236" y="102" />
+                    <use href="#star" x="305" y="79" />
+                    <use href="#star" x="538" y="216" />
+                    <circle cx="329" cy="104" r="3" />
+                    <circle cx="213" cy="135" r="3" />
+                    <circle cx="162" cy="184" r="3" />
+                    <circle cx="186" cy="155" r="2" />
+                    <circle cx="290" cy="111" r="2" />
+                    <circle cx="359" cy="81" r="2" />
+                  </g>
+                </g>
+                <g fill="#4167ee" class="sparkles">
+                  <use href="#star" x="100" y="189" />
+                  <use href="#star" transform="translate(555 117) scale(1.4)" />
+                  <use href="#star" transform="translate(579 102) scale(.62)" />
+                  <use href="#star" transform="translate(150 88) scale(.75)" />
+                </g>
+                <ellipse
+                  cx="328"
+                  cy="481"
+                  rx="270"
+                  ry="22"
+                  fill="#88a5df"
+                  opacity=".26"
+                />
+                <g
+                  stroke="#14244e"
+                  stroke-width="6"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <rect
+                    x="48"
+                    y="450"
+                    width="554"
+                    height="23"
+                    rx="11"
+                    fill="#f8ebd4"
+                  />
+                  <path d="M63 466h520" stroke="#deb994" stroke-width="5" />
+                  <path
+                    d="M189 448q-15-194 138-197 157 0 151 197Z"
+                    fill="url(#coat)"
+                  />
+                  <path
+                    d="M234 420q36-104 95-105 68 1 102 105Z"
+                    fill="url(#feather)"
+                  />
+                  <path
+                    d="M440 333q52 15 65 89 4 30-52 19l-28-20"
+                    fill="url(#plume)"
+                  />
+                  <g class="head">
+                    <path
+                      d="M182 121Q205 128 253 146q76-34 152 0 43-12 68-28-1 47-11 73 27 34 21 89-9 92-154 96-141-2-155-95-8-47 17-89-13-36-9-71Z"
+                      fill="url(#plume)"
+                    />
+                    <path
+                      d="M199 146q23 7 36 18l-27 21Z M459 145q-16 7-37 18l28 21Z"
+                      fill="#738dfb"
+                      stroke="none"
+                    />
+                    <path
+                      d="M304 155l8 12m17-16v13m22-8-7 11"
+                      stroke="#849fff"
+                      stroke-width="7"
+                    />
+                    <path
+                      d="M329 225q-34-53-84-40-66 14-53 92 8 62 137 85 114-19 134-80 18-76-53-97-45-14-81 40Z"
+                      fill="url(#feather)"
+                      stroke="none"
+                    />
+                    <g class="eyes">
+                      <g transform="translate(262 253)"><use href="#eye" /></g>
+                      <g transform="translate(396 253)"><use href="#eye" /></g>
+                    </g>
+                    <path
+                      class="smile"
+                      fill="none"
+                      d="M226 267q36-50 72 0m62 0q36-50 72 0"
+                      stroke-width="10"
+                    />
+                    <path
+                      d="M310 290q19-16 37 0l-18 27Z"
+                      fill="url(#amber)"
+                      stroke-width="4"
+                    />
+                    <g stroke="#f69e7c" stroke-width="5">
+                      <path d="m227 304-3 7m15-5-3 8m187-9-3 7m15-9-3 7" />
+                    </g>
+                    <path
+                      d="M175 258q-22-164 150-165 168 0 157 163"
+                      fill="none"
+                      stroke-width="20"
+                    />
+                    <path
+                      d="M176 221q0-121 149-122 149 1 157 122"
+                      fill="none"
+                      stroke-width="7"
+                      stroke="#536898"
+                    />
+                    <rect
+                      x="158"
+                      y="223"
+                      width="41"
+                      height="83"
+                      rx="18"
+                      fill="#6387ff"
+                    />
+                    <rect
+                      x="458"
+                      y="223"
+                      width="41"
+                      height="83"
+                      rx="18"
+                      fill="#6387ff"
+                    />
+                    <path
+                      d="M171 244v38m301-38v38"
+                      stroke="#b5caff"
+                      stroke-width="5"
+                    />
+                    <path d="M485 303q-4 32-65 32" fill="none" />
+                    <rect
+                      x="386"
+                      y="324"
+                      width="40"
+                      height="20"
+                      rx="10"
+                      fill="#334775"
+                    />
+                  </g>
+                  <g class="cup">
+                    <path
+                      d="M515 397q46-12 40 16-4 17-34 17"
+                      fill="none"
+                      stroke-width="14"
+                    />
+                    <path
+                      d="M515 397q46-12 40 16-4 17-34 17"
+                      fill="none"
+                      stroke-width="6"
+                      stroke="#ffcb61"
+                    />
+                    <path
+                      d="M454 388q0-5 6-5h63q6 0 6 5l-5 48q-1 12-16 12h-34q-14 0-15-12Z"
+                      fill="url(#amber)"
+                    />
+                    <path d="M463 395h55" stroke="#ffe7aa" stroke-width="4" />
+                    <path
+                      d="M497 404l-13 15h8l-5 13 15-17h-8Z"
+                      fill="#1b2b54"
+                      stroke="none"
+                    />
+                    <g
+                      stroke="white"
+                      fill="none"
+                      stroke-width="5"
+                      class="steam"
+                    >
+                      <path d="M488 367q9-8 1-18t3-21m13 38q9-7 2-16" />
+                    </g>
+                  </g>
+                  <path
+                    d="M122 440h302q5 12-17 12H142q-16 0-20-12Z"
+                    fill="#bac9e8"
+                  />
+                  <path
+                    d="M95 314q-2-11 10-11h222q12 0 15 11l29 126H124Z"
+                    fill="url(#metal)"
+                  />
+                  <path
+                    d="M106 315h220q6 0 7 8"
+                    stroke="#8293b8"
+                    stroke-width="4"
+                    fill="none"
+                  />
+                  <path
+                    d="M231 351a22 22 0 1 0 23 30q-27 1-23-30"
+                    fill="#eaf3ff"
+                    stroke="none"
+                  />
+                  <use
+                    href="#star"
+                    transform="translate(246 361) scale(.75)"
+                    fill="#ffcd59"
+                    stroke="none"
+                  />
+                </g>
+                <g class="signal" transform="translate(53 217) rotate(-10)">
+                  <rect
+                    width="81"
+                    height="61"
+                    rx="17"
+                    fill="#1d347c"
+                    opacity=".16"
+                    y="7"
+                  />
+                  <rect
+                    width="81"
+                    height="61"
+                    rx="17"
+                    fill="#fff"
+                    stroke="#c1d3fc"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M25 20 14 31l11 10m30-21 11 11-11 10M45 16l-9 30"
+                    fill="none"
+                    stroke="#3357de"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </g>
+                <g
+                  class="signal delay"
+                  transform="translate(544 203) rotate(10)"
+                >
+                  <rect
+                    width="65"
+                    height="65"
+                    rx="19"
+                    fill="#1d347c"
+                    opacity=".16"
+                    y="6"
+                  />
+                  <rect
+                    width="65"
+                    height="65"
+                    rx="19"
+                    fill="#fff"
+                    stroke="#c1d3fc"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M32 12 14 19v13q0 12 18 21 18-9 18-21V19Z"
+                    fill="#235ecf"
+                  />
+                  <path
+                    d="m24 32 6 6 11-13"
+                    fill="none"
+                    stroke="#fff"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </g>
+              </svg>
+            </button>
+            <span id="pip-hint"
+              >Tap Pip to say hi
+              <svg viewBox="0 0 58 36" aria-hidden="true">
+                <path d="M2 4Q10 34 55 24m-11-7 11 7-8 10" /></svg
+            ></span>
+            <span id="pip-line" role="status"></span>
+          </div>
+        </section>
+        <div class="integrations wrap">
+          <span>Powered by</span>
+          <a href="https://github.com/future-agi/omega"
+            ><b class="omega" aria-hidden="true">Ω</b>Future AGI Omega</a
+          >
+          <a href="https://www.tirioncode.com/"
+            ><svg aria-hidden="true"><use href="#term" /></svg>Tirion</a
+          >
+          <a href="https://sonarcloud.io/dashboard?id=vishal88736_shiftguard"
+            ><svg viewBox="0 0 25 25" aria-hidden="true">
+              <path d="M2 9q11 3 13 15M6 5q12 3 14 15M11 2q10 2 12 12" /></svg
+            >SonarQube Cloud</a
+          >
+        </div>
+      </main>
+    </div>
+    <div class="wrap lower">
+      <section id="desk" aria-labelledby="desk-title">
+        <div class="section-head">
+          <div>
+            <p class="label">Operations</p>
+            <h2 id="desk-title">Shift desk</h2>
+          </div>
+          <span class="status" role="status" id="state">Connecting…</span>
+        </div>
+        <div class="console">
+          <div class="toolbar">
+            <strong id="repo">Local workspace</strong>
+            <div class="filters" role="group" aria-label="Filter recorded work">
+              <button data-filter="activity" aria-pressed="true">
+                Activity
+              </button>
+              <button data-filter="drafts" aria-pressed="false">
+                Drafts <span id="draft-count">—</span>
+              </button>
+              <button data-filter="review" aria-pressed="false">
+                Approvals <span id="approval-count">—</span>
+              </button>
+            </div>
+          </div>
+          <div class="work">
+            <ol id="events">
+              <li>Checking the local shift journal…</li>
+            </ol>
+            <aside>
+              <h3>On this shift</h3>
+              <dl>
+                <div>
+                  <dt>Cycles</dt>
+                  <dd id="cycles">—</dd>
+                </div>
+                <div>
+                  <dt>Latest gate</dt>
+                  <dd id="gate">—</dd>
+                </div>
+                <div>
+                  <dt>Reverted</dt>
+                  <dd id="reverted">—</dd>
+                </div>
+                <div>
+                  <dt>Next check</dt>
+                  <dd id="next">—</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+          <div class="console-foot">
+            <span id="stamp"></span><button id="refresh">Refresh</button>
+          </div>
+        </div>
+      </section>
+      <section id="crew" aria-labelledby="crew-title">
+        <p class="label">How it works</p>
+        <h2 id="crew-title">From finding to first draft</h2>
+        <div class="agents">
+          <article>
+            <svg aria-hidden="true"><use href="#search" /></svg>
+            <h3>Scout</h3>
+            <p>
+              Combines SonarQube findings with local lint, type and test
+              results.
+            </p>
+          </article>
+          <article>
+            <svg aria-hidden="true"><use href="#shield" /></svg>
+            <h3>Policy Gate</h3>
+            <p>
+              Sets risky tasks aside for you. The rest of the shift keeps
+              moving.
+            </p>
+          </article>
+          <article>
+            <svg aria-hidden="true"><use href="#code" /></svg>
+            <h3>Tirion Fixer</h3>
+            <p>
+              Works on a separate Git branch and keeps changes within the brief.
+            </p>
+          </article>
+          <article>
+            <svg aria-hidden="true"><use href="#branch" /></svg>
+            <h3>Verifier</h3>
+            <p>
+              Rechecks the patch and its quality gate. Passing drafts wait for
+              your review.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="morning" aria-labelledby="morning-title">
+        <div>
+          <p class="label">Morning report</p>
+          <h2 id="morning-title">Start with what changed.</h2>
+          <p id="report-note">
+            Review verified drafts, rollbacks and pending decisions in one
+            handover.
+          </p>
+        </div>
+        <button id="handover" class="btn solid">
+          <svg aria-hidden="true"><use href="#book" /></svg>View handover
+        </button>
+      </section>
+      <footer>
+        <a href="#" class="brand"
+          ><img src="/mark.svg" width="30" height="30" alt="" />ShiftGuard</a
+        ><span>Apache 2.0 · Vishal Agrawal</span
+        ><a href="https://github.com/vishal88736/shiftguard#readme"
+          >Documentation <svg aria-hidden="true"><use href="#out" /></svg
+        ></a>
+      </footer>
+    </div>
+    <dialog id="guide" aria-labelledby="guide-title">
+      <form method="dialog">
+        <button aria-label="Close quick start">
+          <svg aria-hidden="true"><use href="#close" /></svg>
+        </button>
+      </form>
+      <h2 id="guide-title">Start a shift</h2>
+      <p>
+        From your ShiftGuard checkout, configure a separate trusted target in
+        <code>.env</code>. Review <code>shift-brief.md</code> and confirm you
+        can push drafts.
+      </p>
+      <pre>
+npm ci --ignore-scripts
+npm run brief:check
+npm run doctor
+npm run test:pull-the-plug
+npm run shift:start</pre>
+      <p>
+        Keep the runner awake. The default shift lasts 6 hours and 20 minutes.
+        The crew never merges.
+      </p>
+      <a
+        class="btn solid"
+        href="https://github.com/vishal88736/shiftguard#setup"
+        >Full setup guide <svg aria-hidden="true"><use href="#out" /></svg
+      ></a>
+    </dialog>
+    <dialog id="summary" aria-labelledby="summary-title">
+      <form method="dialog">
+        <button aria-label="Close report">
+          <svg aria-hidden="true"><use href="#close" /></svg>
+        </button>
+      </form>
+      <h2 id="summary-title">Morning report</h2>
+      <pre id="report-text"></pre>
+      <a href="/morning-report.md" download class="btn solid" id="download"
+        >Download Markdown</a
+      >
+    </dialog>
+  </body>
+</html>

@@ -33,11 +33,8 @@ async function finish(c: Checkpoint, t: Task, s: Settings, p: Ports) {
   try {
     if (!t.reason?.startsWith("Interrupted worker"))
       await p.cleanup(s, t, Boolean(t.reason));
-    t.status = t.reason
-      ? t.status === "PENDING_APPROVAL"
-        ? "PENDING_APPROVAL"
-        : "REVERTED"
-      : "VERIFIED";
+    if (t.status !== "PENDING_APPROVAL")
+      t.status = t.reason ? "REVERTED" : "VERIFIED";
   } catch {
     queue(c, t, "Cleanup incomplete. Inspect " + (t.branch ?? t.id));
   }

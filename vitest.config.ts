@@ -2,6 +2,9 @@ import { defineConfig } from "vitest/config";
 export default defineConfig({
   test: {
     include: ["tests/**/*.test.ts"],
-    coverage: { include: ["src/**/*.ts"], reporter: ["text", "lcov"] },
+    coverage: {
+      include: ["src/**/*.ts", "web/**/*.ts"],
+      reporter: ["text", "lcov"],
+    },
   },
 });

@@ -1,3 +1,4 @@
+import { startDesk } from "./desk.js";
 import { config } from "./config.js";
 import { schedule } from "./omega/scheduler.js";
 import { report } from "./report.js";
@@ -46,6 +47,7 @@ async function doctor(s: Settings) {
   return ready;
 }
 async function main() {
+  if (process.argv[2] === "ui") return startDesk();
   const s = config();
   switch (process.argv[2]) {
     case "brief:check":

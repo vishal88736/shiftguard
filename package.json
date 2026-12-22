@@ -19,9 +19,11 @@
     "brief:check": "tsx src/cli.ts brief:check",
     "shift:start": "tsx src/cli.ts shift:start",
     "report": "tsx src/cli.ts report",
-    "test:pull-the-plug": "tsx scripts/pull-the-plug.ts"
+    "test:pull-the-plug": "tsx scripts/pull-the-plug.ts",
+    "ui": "npm run build && node dist/src/cli.js ui"
   },
   "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "@future-agi/omega-core": "^1.9.0",
     "@future-agi/omega-memory": "^1.9.0",
     "@future-agi/omega-sdk": "^1.9.0"
@@ -31,6 +33,7 @@
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9.39.5",
+    "jsdom": "^26.1.0",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "5.9",

@@ -30,7 +30,7 @@ async function payload(req: IncomingMessage) {
   if (body.model !== process.env.TIRION_BUILD_BASE_MODEL)
     throw Error("Unexpected model");
   if (req.url === "/api/chat") {
-    body.think = false;
+    if (body.model?.startsWith("gemma")) body.think = false;
     body.options = { ...body.options, temperature: 0 };
   }
   return JSON.stringify(body);
@@ -63,15 +63,15 @@ async function forward(req: IncomingMessage, res: ServerResponse) {
   }
   res.end();
 }
-// The installed Tirion Ollama provider omits think even for --reasoning-effort off.
-// Only the opted-in local Gemma worker gets this temporary, loopback-only endpoint.
+// Keep local offline Ollama models deterministic at temperature 0.
+// The installed Tirion Ollama provider also omits think for gemma --reasoning-effort off.
 export async function withGemma<T>(
   invoke: (env: NodeJS.ProcessEnv) => Promise<T>,
 ) {
   if (
     process.env.TIRION_OFFLINE !== "1" ||
     process.env.TIRION_BUILD_PROVIDER_PROFILE !== "ollama" ||
-    !process.env.TIRION_BUILD_BASE_MODEL?.startsWith("gemma")
+    !process.env.TIRION_BUILD_BASE_MODEL
   )
     return invoke({});
   const server = createServer((req, res) => {

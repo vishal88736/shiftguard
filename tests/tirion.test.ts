@@ -1,6 +1,38 @@
 import { it, expect, vi } from "vitest";
-import { parse } from "../src/tools/tirion.js";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { parse, taskContext } from "../src/tools/tirion.js";
 import { withGemma } from "../src/tools/gemma.js";
+import { tree } from "../src/tools/git.js";
+
+it("includes line bounds and target line in Tirion task context", () => {
+  const cwd = process.cwd();
+  const dir = mkdtempSync(tmpdir() + "/sg-ctx-");
+  process.chdir(dir);
+  try {
+    const task = {
+      id: "ctx1",
+      file: "src/a.ts",
+      line: 2,
+      rule: "typescript:S6594",
+      evidence: "typescript:S6594 2 Use RegExp.exec()",
+      status: "IN_PROGRESS" as const,
+      done: [],
+    };
+    const root = tree(task);
+    mkdirSync(root + "/src", { recursive: true });
+    writeFileSync(root + "/src/a.ts", "const a = 1;\nconst b = 2;\nconst c = 3;\n");
+    const parsed = JSON.parse(taskContext(task));
+    expect(parsed.start_line).toBe(1);
+    expect(parsed.end_line).toBe(4);
+    expect(parsed.target_line).toBe("const b = 2;");
+    expect(parsed.hint).toContain(".exec(");
+    expect(parsed.expected_sha256).toMatch(/^[0-9a-f]{64}$/);
+  } finally {
+    process.chdir(cwd);
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
 
 const response = {
   exit_code: 0,
@@ -45,7 +77,9 @@ it("restricts local Gemma to the configured model and streams the original resul
   const reply = vi.fn(async (_url: string, init?: RequestInit) => {
     if (init?.body) {
       const body = JSON.parse(String(init.body));
-      expect(body.think).toBe(false);
+      expect(body.think).toBe(
+        body.model.startsWith("gemma") ? false : undefined,
+      );
       expect(body.options.temperature).toBe(0);
     }
     return new Response('{"done":true}');
@@ -67,7 +101,15 @@ it("restricts local Gemma to the configured model and streams the original resul
       expect((await post("other")).status).toBe(502);
       expect(await (await post("gemma4:e4b")).text()).toBe('{"done":true}');
     });
-    expect(reply).toHaveBeenCalledTimes(2);
+    vi.stubEnv("TIRION_BUILD_BASE_MODEL", "qwen3.5:4b");
+    await withGemma(async (env) => {
+      const res = await real(env.OLLAMA_BASE_URL! + "/chat", {
+        method: "POST",
+        body: JSON.stringify({ model: "qwen3.5:4b" }),
+      });
+      expect(await res.text()).toBe('{"done":true}');
+    });
+    expect(reply).toHaveBeenCalledTimes(3);
   } finally {
     vi.unstubAllGlobals();
     vi.unstubAllEnvs();

@@ -20,6 +20,7 @@
     "shift:once": "tsx src/cli.ts shift:once",
     "shift:start": "tsx src/cli.ts shift:start",
     "report": "tsx src/cli.ts report",
+    "report:send": "tsx src/cli.ts report:send",
     "test:pull-the-plug": "tsx scripts/pull-the-plug.ts",
     "ui": "npm run build && node dist/src/cli.js ui"
   },

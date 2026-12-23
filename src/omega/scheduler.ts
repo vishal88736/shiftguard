@@ -80,7 +80,7 @@ export async function schedule(s: Settings, single = false) {
     c.finished = true;
     save(c);
     log(c, "FINISHED");
-    await report();
+    await report(process.env.REPORT_NOTIFY_ON_FINISH === "true");
   } finally {
     release();
   }

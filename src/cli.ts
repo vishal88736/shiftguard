@@ -2,7 +2,7 @@ import { setDefaultResultOrder } from "node:dns";
 import { startDesk } from "./desk.js";
 import { config } from "./config.js";
 import { schedule } from "./omega/scheduler.js";
-import { report } from "./report.js";
+import { report, sendMorningReport } from "./report.js";
 import { run, validate } from "./tools/git.js";
 import { baseline, issues } from "./tools/sonar.js";
 import { redact } from "./state/journal.js";
@@ -74,7 +74,12 @@ async function main() {
       if (!(await doctor(s))) process.exitCode = 1;
       return;
     case "report":
-      return report();
+      return report(
+        process.argv.includes("--notify") ||
+          process.env.REPORT_NOTIFY_ON_FINISH === "true",
+      );
+    case "report:send":
+      return sendMorningReport();
     case "shift:once":
     case "shift:start":
       if (!(await doctor(s))) throw Error("Preflight incomplete");

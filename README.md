@@ -61,7 +61,21 @@ npm run shift:once
 npm run shift:start
 # On demand, in another terminal
 npm run report
+# Deliver the latest morning report to Discord and/or Slack webhooks (read-only on runs/)
+npm run report:send
 ```
+
+### Connect Discord & Slack for the morning report
+
+Set either or both optional webhook URLs in `.env` (never commit them):
+
+| Variable | Value |
+|---|---|
+| `DISCORD_WEBHOOK_URL` | `https://discord.com/api/webhooks/<id>/<token>` |
+| `SLACK_WEBHOOK_URL` | `https://hooks.slack.com/services/<team>/<channel>/<secret>` |
+| `REPORT_NOTIFY_ON_FINISH` | `true` to send automatically when a shift finishes (`false` by default) |
+
+Run `npm run report:send` anytime to post a short, honest digest (verified Draft PR links, reverted failures, pending approvals, and main gate status) without touching `runs/`. ShiftGuard strictly validates webhook hosts over HTTPS and keeps the local Shift Desk server read-only.
 
 A one-cycle run has a separate shift ID. The desk and report show the most recent ID. Move completed smoke artifacts into an ignored local archive if you need separate raw log files. Keep the host awake and connected. Use a persistent terminal session. Restart the same command from this directory to recover an interrupted run. A completed shift starts a new ID on the next launch. Do not edit policy or change targets during recovery. Run the crash demonstration separately from the uninterrupted competition shift.
 

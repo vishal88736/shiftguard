@@ -1,6 +1,7 @@
 import { writeFileSync, renameSync } from "node:fs";
 import { read } from "./state/checkpoint.js";
 import { approvals, latestEvents } from "./state/journal.js";
+import { buildDigest, sendDigest } from "./tools/notify.js";
 import type { JournalEvent, ApprovalItem } from "./types.js";
 async function summary(counts: string) {
   const model = process.env.GEMMA_MODEL;
@@ -157,7 +158,7 @@ function handover(events: JournalEvent[], items: ApprovalItem[]) {
   ];
   return { counts, top, details };
 }
-export async function report() {
+export async function report(notify = false) {
   const events = latestEvents();
   const shift = events.at(-1)?.shift;
   if (!shift) throw Error("No shift recorded");
@@ -174,4 +175,29 @@ export async function report() {
   writeFileSync(temp, lines.join("\n"), { mode: 0o600, flush: true });
   renameSync(temp, path);
   console.log(path);
+  if (notify) {
+    const res = await sendDigest(buildDigest(events, items, advice));
+    printNotify(res);
+  }
+}
+
+function printNotify(res: Awaited<ReturnType<typeof sendDigest>>) {
+  if (res.sent.length) console.log("Sent report to:", res.sent.join(", "));
+  if (res.skipped.length)
+    console.log("Skipped unconfigured:", res.skipped.join(", "));
+  for (const f of res.failed)
+    console.error("Failed " + f.channel + ":", f.error);
+}
+
+export async function sendMorningReport() {
+  const events = latestEvents();
+  const shift = events.at(-1)?.shift;
+  if (!shift) throw Error("No shift recorded");
+  const items = read<ApprovalItem[]>(approvals, []).filter(
+    (a) => a.shift === shift,
+  );
+  const digest = buildDigest(events, items);
+  const res = await sendDigest(digest);
+  printNotify(res);
+  if (res.failed.length) process.exitCode = 1;
 }

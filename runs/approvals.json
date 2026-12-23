@@ -1,0 +1,82 @@
+[
+  {
+    "at": "2026-12-22T20:07:35.526Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "728b0230ebaaf6f2",
+    "status": "PENDING_APPROVAL",
+    "file": "src/utils.ts",
+    "reason": "sensitive or high severity finding"
+  },
+  {
+    "at": "2026-12-22T20:07:35.533Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "95865206250db9a8",
+    "status": "PENDING_APPROVAL",
+    "file": "src/utils.ts",
+    "reason": "sensitive or high severity finding"
+  },
+  {
+    "at": "2026-12-22T20:07:35.540Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "9b53593dcc41e3c2",
+    "status": "PENDING_APPROVAL",
+    "file": "src/utils.ts",
+    "reason": "requires human review (typescript:S1135)"
+  },
+  {
+    "at": "2026-12-22T20:07:35.547Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "dc4b563d3e390796",
+    "status": "PENDING_APPROVAL",
+    "file": "src/query.ts",
+    "reason": "requires human review (typescript:S1135)"
+  },
+  {
+    "at": "2026-12-22T20:07:35.553Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "17b1d1909a6f8d2f",
+    "status": "PENDING_APPROVAL",
+    "file": "src/url.ts",
+    "reason": "requires human review (typescript:S1874)"
+  },
+  {
+    "at": "2026-12-22T20:07:35.560Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "5759150da1125767",
+    "status": "PENDING_APPROVAL",
+    "file": "src/url.ts",
+    "reason": "requires human review (typescript:S1874)"
+  },
+  {
+    "at": "2026-12-22T20:07:35.567Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "96e4e607ea0c1803",
+    "status": "PENDING_APPROVAL",
+    "file": "src/url.ts",
+    "reason": "requires human review (typescript:S1874)"
+  },
+  {
+    "at": "2026-12-22T20:07:35.574Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "e31114dc970ba8d5",
+    "status": "PENDING_APPROVAL",
+    "file": "src/parse.ts",
+    "reason": "sensitive or high severity finding"
+  },
+  {
+    "at": "2026-12-22T20:07:35.580Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "aafdadb263148f42",
+    "status": "PENDING_APPROVAL",
+    "file": "test/fixture/urltestdata.json",
+    "reason": "sensitive or high severity finding"
+  },
+  {
+    "at": "2026-12-22T20:07:35.586Z",
+    "shift": "410a029a-6602-4cff-afa9-8843836553f7",
+    "id": "f511453b59ec6af9",
+    "status": "PENDING_APPROVAL",
+    "file": "src/punycode.ts",
+    "reason": "requires human review (typescript:S7724)"
+  }
+]

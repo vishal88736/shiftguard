@@ -1,0 +1,795 @@
+{"at":"2026-12-22T20:07:29.072Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"START","step":"discover","detail":"vishal88736/shiftguard-ufo"}
+{"at":"2026-12-22T20:07:29.078Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"CYCLE","step":"discover","detail":"1"}
+{"at":"2026-12-22T20:07:29.110Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T20:07:30.882Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T20:07:31.764Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T20:07:34.636Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T20:07:35.082Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T20:07:35.493Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T20:07:35.505Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"event":"DISCOVERED","step":"discover","detail":"37 new tasks"}
+{"at":"2026-12-22T20:07:35.522Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T20:07:35.530Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"728b0230ebaaf6f2","event":"PENDING_APPROVAL","step":"classify","detail":"src/utils.ts sensitive or high severity finding"}
+{"at":"2026-12-22T20:07:35.537Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"95865206250db9a8","event":"PENDING_APPROVAL","step":"classify","detail":"src/utils.ts sensitive or high severity finding"}
+{"at":"2026-12-22T20:07:35.543Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"9b53593dcc41e3c2","event":"PENDING_APPROVAL","step":"classify","detail":"src/utils.ts requires human review (typescript:S1135)"}
+{"at":"2026-12-22T20:07:35.550Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"dc4b563d3e390796","event":"PENDING_APPROVAL","step":"classify","detail":"src/query.ts requires human review (typescript:S1135)"}
+{"at":"2026-12-22T20:07:35.556Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"17b1d1909a6f8d2f","event":"PENDING_APPROVAL","step":"classify","detail":"src/url.ts requires human review (typescript:S1874)"}
+{"at":"2026-12-22T20:07:35.563Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"5759150da1125767","event":"PENDING_APPROVAL","step":"classify","detail":"src/url.ts requires human review (typescript:S1874)"}
+{"at":"2026-12-22T20:07:35.570Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"96e4e607ea0c1803","event":"PENDING_APPROVAL","step":"classify","detail":"src/url.ts requires human review (typescript:S1874)"}
+{"at":"2026-12-22T20:07:35.577Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"e31114dc970ba8d5","event":"PENDING_APPROVAL","step":"classify","detail":"src/parse.ts sensitive or high severity finding"}
+{"at":"2026-12-22T20:07:35.582Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"aafdadb263148f42","event":"PENDING_APPROVAL","step":"classify","detail":"test/fixture/urltestdata.json sensitive or high severity finding"}
+{"at":"2026-12-22T20:07:35.589Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"f511453b59ec6af9","event":"PENDING_APPROVAL","step":"classify","detail":"src/punycode.ts requires human review (typescript:S7724)"}
+{"at":"2026-12-22T20:07:35.598Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T20:07:35.602Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 69 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T20:07:35.609Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T20:07:35.617Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T20:07:35.620Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T20:07:36.758Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/159535794f3d651e"}
+{"at":"2026-12-22T20:07:36.764Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T20:07:36.767Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T20:07:36.773Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T20:07:52.959Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22749,"cost":0}
+{"at":"2026-12-22T20:07:52.965Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T20:07:52.973Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T20:07:52.976Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T20:07:52.992Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T20:07:52.995Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T20:07:54.984Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T20:07:55.862Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T20:07:59.225Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T20:07:59.238Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T20:07:59.246Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T20:07:59.249Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T20:08:05.894Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/2"}
+{"at":"2026-12-22T20:08:06.424Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:08:16.743Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:08:27.043Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:08:37.571Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:08:48.280Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:08:58.839Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:09:09.383Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:09:19.929Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T20:09:20.455Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T20:09:20.458Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T20:09:20.592Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 44a954ede425975d0a53812c5102103340d257a5 https://github.com/vishal88736/shiftguard-ufo/pull/2 OK"}
+{"at":"2026-12-22T20:09:20.599Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":1,"task":"159535794f3d651e","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T20:27:29.160Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"CYCLE","step":"discover","detail":"2"}
+{"at":"2026-12-22T20:27:29.167Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T20:27:30.675Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T20:27:31.385Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T20:27:33.854Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T20:27:34.400Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T20:27:34.743Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T20:27:34.754Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"event":"DISCOVERED","step":"discover","detail":"26 new tasks"}
+{"at":"2026-12-22T20:27:34.764Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T20:27:34.771Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T20:27:34.775Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 65 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T20:27:34.781Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T20:27:34.790Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T20:27:34.793Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T20:27:35.743Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/2daf13d9b37f7aff"}
+{"at":"2026-12-22T20:27:35.749Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T20:27:35.751Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T20:27:35.757Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T20:27:44.253Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22651,"cost":0}
+{"at":"2026-12-22T20:27:44.260Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T20:27:44.268Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T20:27:44.271Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T20:27:44.285Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T20:27:44.288Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T20:27:46.014Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T20:27:46.833Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T20:27:49.567Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T20:27:49.579Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T20:27:49.586Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T20:27:49.590Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T20:27:55.123Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/3"}
+{"at":"2026-12-22T20:27:56.128Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:28:07.037Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:28:17.917Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:28:28.818Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:28:39.779Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:28:50.402Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:29:00.953Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:29:11.511Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:29:22.088Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T20:29:22.633Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T20:29:22.636Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T20:29:22.757Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 bd809de81412ac96586050ebb671139dc949cbf0 https://github.com/vishal88736/shiftguard-ufo/pull/3 OK"}
+{"at":"2026-12-22T20:29:22.765Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":2,"task":"2daf13d9b37f7aff","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T20:47:29.161Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"CYCLE","step":"discover","detail":"3"}
+{"at":"2026-12-22T20:47:29.166Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T20:47:30.529Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T20:47:31.268Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T20:47:33.791Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T20:47:34.143Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T20:47:34.497Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T20:47:34.509Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"event":"DISCOVERED","step":"discover","detail":"25 new tasks"}
+{"at":"2026-12-22T20:47:34.518Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T20:47:34.524Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T20:47:34.527Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 63 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T20:47:34.533Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T20:47:34.540Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T20:47:34.544Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T20:47:35.533Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/307f3748c3df38c0"}
+{"at":"2026-12-22T20:47:35.538Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T20:47:35.541Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T20:47:35.546Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T20:47:45.238Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22765,"cost":0}
+{"at":"2026-12-22T20:47:45.249Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T20:47:45.262Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T20:47:45.275Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T20:47:45.304Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T20:47:45.315Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T20:47:47.116Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T20:47:47.881Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T20:47:50.657Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T20:47:50.676Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T20:47:50.691Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T20:47:50.699Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T20:47:55.714Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/4"}
+{"at":"2026-12-22T20:47:56.684Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:48:07.584Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:48:18.576Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:48:28.884Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T20:48:39.869Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:48:50.219Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:49:00.743Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T20:49:11.391Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T20:49:12.099Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T20:49:12.103Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T20:49:12.223Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 7f42619a64c2c52c5e55419d82a329d693d7a97b https://github.com/vishal88736/shiftguard-ufo/pull/4 OK"}
+{"at":"2026-12-22T20:49:12.232Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":3,"task":"307f3748c3df38c0","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T21:07:29.062Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"CYCLE","step":"discover","detail":"4"}
+{"at":"2026-12-22T21:07:29.071Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T21:07:30.394Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T21:07:31.124Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T21:07:33.522Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T21:07:34.155Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T21:07:34.495Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T21:07:34.507Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"event":"DISCOVERED","step":"discover","detail":"24 new tasks"}
+{"at":"2026-12-22T21:07:34.522Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T21:07:34.533Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T21:07:34.540Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"ALLOW","step":"classify","detail":"src/parse.ts typescript:S7781 74 Use `replaceAll()` with a string literal instead of this global regex."}
+{"at":"2026-12-22T21:07:34.550Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T21:07:34.562Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T21:07:34.568Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T21:07:35.510Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/388478501ac0380b"}
+{"at":"2026-12-22T21:07:35.519Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T21:07:35.523Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T21:07:35.532Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/parse.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T21:07:44.326Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22713,"cost":0}
+{"at":"2026-12-22T21:07:44.332Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T21:07:44.339Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T21:07:44.343Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T21:07:44.357Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T21:07:44.360Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T21:07:46.094Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T21:07:46.865Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T21:07:49.672Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T21:07:49.684Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/parse.ts"}
+{"at":"2026-12-22T21:07:49.690Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T21:07:49.693Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T21:07:54.892Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/5"}
+{"at":"2026-12-22T21:07:55.478Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:08:06.076Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:08:16.897Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:08:27.176Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:08:37.693Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:08:47.951Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:08:58.183Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:09:08.456Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:09:18.975Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:09:29.275Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:09:39.776Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:09:50.317Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:10:00.824Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:10:11.329Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:10:21.585Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:10:31.894Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:10:42.400Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:10:52.914Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:11:03.402Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:11:13.917Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:11:24.410Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:11:34.703Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:11:45.313Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:11:55.814Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:12:06.310Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:12:17.051Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:12:27.349Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:12:37.938Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:12:48.905Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:12:58.916Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"FAILURE","step":"verify_sonar","detail":"Error: PR quality gate timeout"}
+{"at":"2026-12-22T21:12:58.925Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T21:12:58.928Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T21:13:05.464Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"REVERTED","step":"finalize","detail":"src/parse.ts typescript:S7781 Error: PR quality gate timeout 11712d0de143c09c4f38985b3c2df6e07246f0a2 https://github.com/vishal88736/shiftguard-ufo/pull/5"}
+{"at":"2026-12-22T21:13:05.471Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":4,"task":"388478501ac0380b","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T21:27:29.078Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"CYCLE","step":"discover","detail":"5"}
+{"at":"2026-12-22T21:27:29.086Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T21:27:30.465Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T21:27:31.184Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T21:27:33.657Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T21:27:33.936Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T21:27:34.270Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T21:27:34.283Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"event":"DISCOVERED","step":"discover","detail":"23 new tasks"}
+{"at":"2026-12-22T21:27:34.301Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T21:27:34.311Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T21:27:34.317Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 95 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T21:27:34.328Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T21:27:34.338Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T21:27:34.343Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T21:27:35.319Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/6950b939a2030d21"}
+{"at":"2026-12-22T21:27:35.329Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T21:27:35.335Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T21:27:35.345Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T21:28:17.188Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":70676,"cost":0}
+{"at":"2026-12-22T21:28:17.200Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T21:28:17.216Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T21:28:17.222Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T21:28:17.242Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T21:28:17.248Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T21:28:19.032Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T21:28:19.844Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T21:28:22.735Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T21:28:22.757Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T21:28:22.769Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T21:28:22.775Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T21:28:27.479Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/6"}
+{"at":"2026-12-22T21:28:27.822Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:28:38.064Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:28:48.667Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:28:58.953Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:29:09.509Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T21:29:20.058Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T21:29:30.611Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T21:29:31.162Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T21:29:31.167Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T21:29:31.287Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 25971f9aa422c9115e36a9fecae7bc2e8fe3f5f6 https://github.com/vishal88736/shiftguard-ufo/pull/6 OK"}
+{"at":"2026-12-22T21:29:31.302Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":5,"task":"6950b939a2030d21","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T21:47:29.145Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"CYCLE","step":"discover","detail":"6"}
+{"at":"2026-12-22T21:47:29.154Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T21:47:30.512Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T21:47:31.212Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T21:47:33.640Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T21:47:33.969Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T21:47:34.332Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T21:47:34.345Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"event":"DISCOVERED","step":"discover","detail":"22 new tasks"}
+{"at":"2026-12-22T21:47:34.360Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T21:47:34.369Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T21:47:34.373Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 98 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T21:47:34.381Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T21:47:34.392Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T21:47:34.397Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T21:47:35.344Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/72098bddd6f148c3"}
+{"at":"2026-12-22T21:47:35.353Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T21:47:35.359Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T21:47:35.369Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T21:47:45.016Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22716,"cost":0}
+{"at":"2026-12-22T21:47:45.026Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T21:47:45.038Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T21:47:45.043Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T21:47:45.063Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T21:47:45.070Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T21:47:46.797Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T21:47:47.599Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T21:47:50.335Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T21:47:50.350Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T21:47:50.362Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T21:47:50.369Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T21:47:55.403Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/7"}
+{"at":"2026-12-22T21:47:55.925Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:48:06.424Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:48:16.679Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:48:26.929Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:48:37.204Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T21:48:47.701Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T21:48:58.260Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T21:49:08.947Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T21:49:19.524Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T21:49:20.064Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T21:49:20.070Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T21:49:20.192Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 8a6336493f9029189f75533e0beab4d14076213a https://github.com/vishal88736/shiftguard-ufo/pull/7 OK"}
+{"at":"2026-12-22T21:49:20.206Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":6,"task":"72098bddd6f148c3","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T22:07:29.148Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"CYCLE","step":"discover","detail":"7"}
+{"at":"2026-12-22T22:07:29.156Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T22:07:30.476Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T22:07:31.167Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T22:07:33.608Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T22:07:34.625Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T22:07:35.257Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T22:07:35.268Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"event":"DISCOVERED","step":"discover","detail":"21 new tasks"}
+{"at":"2026-12-22T22:07:35.279Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T22:07:35.284Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T22:07:35.288Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 166 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T22:07:35.294Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T22:07:35.300Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T22:07:35.304Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T22:07:36.233Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/8087429cf211ca78"}
+{"at":"2026-12-22T22:07:36.239Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T22:07:36.242Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T22:07:36.247Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T22:07:44.978Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22611,"cost":0}
+{"at":"2026-12-22T22:07:44.985Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T22:07:44.992Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T22:07:44.995Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T22:07:45.010Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T22:07:45.015Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T22:07:46.781Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T22:07:47.543Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T22:07:50.303Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T22:07:50.317Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T22:07:50.324Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T22:07:50.328Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T22:07:55.227Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/8"}
+{"at":"2026-12-22T22:07:56.147Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:08:06.445Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:08:16.983Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:08:27.237Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:08:37.724Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:08:48.331Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:08:58.884Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:09:09.430Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:09:19.963Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T22:09:20.530Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T22:09:20.533Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T22:09:20.651Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 aecd872d97aa337d83adeb2362610c66df73ed51 https://github.com/vishal88736/shiftguard-ufo/pull/8 OK"}
+{"at":"2026-12-22T22:09:20.659Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":7,"task":"8087429cf211ca78","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T22:27:29.154Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"CYCLE","step":"discover","detail":"8"}
+{"at":"2026-12-22T22:27:29.161Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T22:27:30.518Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T22:27:31.227Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T22:27:33.674Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T22:27:34.199Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T22:27:34.556Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T22:27:34.570Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"event":"DISCOVERED","step":"discover","detail":"20 new tasks"}
+{"at":"2026-12-22T22:27:34.587Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T22:27:34.596Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T22:27:34.602Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 96 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T22:27:34.612Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T22:27:34.622Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T22:27:34.628Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T22:27:35.588Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/94762a0eefce25fc"}
+{"at":"2026-12-22T22:27:35.598Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T22:27:35.603Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T22:27:35.615Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T22:27:45.359Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22721,"cost":0}
+{"at":"2026-12-22T22:27:45.371Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T22:27:45.384Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T22:27:45.389Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T22:27:45.409Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T22:27:45.419Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T22:27:47.143Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T22:27:47.937Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T22:27:50.728Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T22:27:50.745Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T22:27:50.757Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T22:27:50.762Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T22:27:55.697Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/9"}
+{"at":"2026-12-22T22:27:56.176Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:28:06.666Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:28:17.152Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:28:27.673Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:28:38.213Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:28:48.775Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:28:59.318Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:29:09.859Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T22:29:10.438Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T22:29:10.443Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T22:29:10.563Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 a60d628c8d5169a2374ad27394cfea677a96694a https://github.com/vishal88736/shiftguard-ufo/pull/9 OK"}
+{"at":"2026-12-22T22:29:10.577Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":8,"task":"94762a0eefce25fc","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T22:47:29.158Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"CYCLE","step":"discover","detail":"9"}
+{"at":"2026-12-22T22:47:29.165Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T22:47:30.500Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T22:47:31.230Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T22:47:33.697Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T22:47:34.216Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T22:47:34.565Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T22:47:34.578Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"event":"DISCOVERED","step":"discover","detail":"19 new tasks"}
+{"at":"2026-12-22T22:47:34.593Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T22:47:34.604Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T22:47:34.608Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 82 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T22:47:34.618Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T22:47:34.627Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T22:47:34.633Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T22:47:35.578Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/ae2b6e2cacc67c7f"}
+{"at":"2026-12-22T22:47:35.590Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T22:47:35.595Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T22:47:35.605Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T22:47:44.454Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22537,"cost":0}
+{"at":"2026-12-22T22:47:44.464Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T22:47:44.478Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T22:47:44.486Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T22:47:44.504Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T22:47:44.512Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T22:47:46.260Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T22:47:47.025Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T22:47:49.864Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T22:47:49.881Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T22:47:49.892Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T22:47:49.898Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T22:47:55.201Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/10"}
+{"at":"2026-12-22T22:47:55.667Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:48:06.259Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:48:16.876Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:48:27.388Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T22:48:37.852Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:48:48.399Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:48:58.947Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T22:49:09.499Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T22:49:10.080Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T22:49:10.085Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T22:49:10.209Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 5956d7cd436ad422ec38f171c1451748fed96472 https://github.com/vishal88736/shiftguard-ufo/pull/10 OK"}
+{"at":"2026-12-22T22:49:10.219Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":9,"task":"ae2b6e2cacc67c7f","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T23:07:29.161Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"CYCLE","step":"discover","detail":"10"}
+{"at":"2026-12-22T23:07:29.169Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T23:07:30.514Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T23:07:31.215Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T23:07:33.636Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T23:07:34.247Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T23:07:34.662Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T23:07:34.672Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"event":"DISCOVERED","step":"discover","detail":"18 new tasks"}
+{"at":"2026-12-22T23:07:34.684Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T23:07:34.692Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T23:07:34.696Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 66 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T23:07:34.703Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T23:07:34.710Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T23:07:34.714Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T23:07:35.654Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/c6a8e249cfd07c1b"}
+{"at":"2026-12-22T23:07:35.660Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T23:07:35.663Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T23:07:35.668Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T23:07:44.180Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22697,"cost":0}
+{"at":"2026-12-22T23:07:44.186Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T23:07:44.193Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T23:07:44.197Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T23:07:44.211Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T23:07:44.214Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T23:07:45.969Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T23:07:46.745Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T23:07:49.580Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T23:07:49.594Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T23:07:49.599Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T23:07:49.601Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T23:07:54.352Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/11"}
+{"at":"2026-12-22T23:07:54.653Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:08:04.893Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:08:15.143Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:08:25.401Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:08:35.719Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:08:46.019Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:08:56.292Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:09:06.549Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T23:09:07.041Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T23:09:07.044Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T23:09:07.163Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 e300683175c3ad60eda9b8c59e736696a5ed44d7 https://github.com/vishal88736/shiftguard-ufo/pull/11 OK"}
+{"at":"2026-12-22T23:09:07.170Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":10,"task":"c6a8e249cfd07c1b","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T23:27:29.110Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"CYCLE","step":"discover","detail":"11"}
+{"at":"2026-12-22T23:27:29.117Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T23:27:30.432Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T23:27:31.156Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T23:27:33.615Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T23:27:34.148Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T23:27:34.488Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T23:27:34.500Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"event":"DISCOVERED","step":"discover","detail":"17 new tasks"}
+{"at":"2026-12-22T23:27:34.513Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T23:27:34.523Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T23:27:34.528Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 113 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T23:27:34.536Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T23:27:34.545Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T23:27:34.550Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T23:27:35.512Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/e37fb05ef32e973c"}
+{"at":"2026-12-22T23:27:35.518Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T23:27:35.521Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T23:27:35.526Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T23:27:44.309Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22565,"cost":0}
+{"at":"2026-12-22T23:27:44.314Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T23:27:44.321Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T23:27:44.324Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T23:27:44.338Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T23:27:44.343Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T23:27:46.112Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T23:27:46.886Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T23:27:49.661Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T23:27:49.674Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T23:27:49.682Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T23:27:49.686Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T23:27:54.898Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/12"}
+{"at":"2026-12-22T23:27:55.134Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:28:05.379Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:28:15.861Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:28:26.091Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:28:36.583Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:28:47.097Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:28:57.628Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:29:08.113Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T23:29:08.641Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T23:29:08.645Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T23:29:08.765Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 53e33d465e6e7171249a4eea621f5a713c9689a9 https://github.com/vishal88736/shiftguard-ufo/pull/12 OK"}
+{"at":"2026-12-22T23:29:08.771Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":11,"task":"e37fb05ef32e973c","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T23:47:29.142Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"CYCLE","step":"discover","detail":"12"}
+{"at":"2026-12-22T23:47:29.150Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-22T23:47:30.499Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-22T23:47:31.214Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-22T23:47:33.654Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-22T23:47:34.269Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-22T23:47:34.617Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-22T23:47:34.628Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"event":"DISCOVERED","step":"discover","detail":"16 new tasks"}
+{"at":"2026-12-22T23:47:34.640Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-22T23:47:34.647Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-22T23:47:34.651Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"ALLOW","step":"classify","detail":"src/encoding.ts typescript:S7781 154 Prefer `String#replaceAll()` over `String#replace()`."}
+{"at":"2026-12-22T23:47:34.658Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-22T23:47:34.664Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-22T23:47:34.669Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-22T23:47:35.609Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/f969435c86ee8f82"}
+{"at":"2026-12-22T23:47:35.615Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-22T23:47:35.618Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-22T23:47:35.623Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/encoding.ts typescript:S7781 attempt 1"}
+{"at":"2026-12-22T23:47:44.398Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22520,"cost":0}
+{"at":"2026-12-22T23:47:44.404Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-22T23:47:44.412Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-22T23:47:44.417Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-22T23:47:44.432Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-22T23:47:44.437Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-22T23:47:46.208Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-22T23:47:47.029Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-22T23:47:49.808Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-22T23:47:49.821Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/encoding.ts"}
+{"at":"2026-12-22T23:47:49.829Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-22T23:47:49.832Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-22T23:47:54.629Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/13"}
+{"at":"2026-12-22T23:47:55.546Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:48:06.069Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:48:17.141Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:48:27.744Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-22T23:48:38.409Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:48:48.740Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:48:59.013Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-22T23:49:09.543Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-22T23:49:10.090Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-22T23:49:10.094Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-22T23:49:10.211Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"VERIFIED","step":"finalize","detail":"src/encoding.ts typescript:S7781 d17d6e1942ac74036028530a88f6b7d6aed415da https://github.com/vishal88736/shiftguard-ufo/pull/13 OK"}
+{"at":"2026-12-22T23:49:10.219Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":12,"task":"f969435c86ee8f82","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T00:07:29.147Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"CYCLE","step":"discover","detail":"13"}
+{"at":"2026-12-23T00:07:29.156Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T00:07:30.508Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T00:07:31.231Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T00:07:33.678Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T00:07:34.029Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T00:07:34.460Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T00:07:34.472Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"event":"DISCOVERED","step":"discover","detail":"15 new tasks"}
+{"at":"2026-12-23T00:07:34.488Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T00:07:34.499Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T00:07:34.504Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"ALLOW","step":"classify","detail":"src/utils.ts typescript:S6606 569 Prefer using nullish coalescing operator (`??=`) instead of an assignment expression, as it is simpler to read."}
+{"at":"2026-12-23T00:07:34.515Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T00:07:34.523Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T00:07:34.528Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T00:07:35.478Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/212be88290f8a819"}
+{"at":"2026-12-23T00:07:35.488Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T00:07:35.493Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T00:07:35.502Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/utils.ts typescript:S6606 attempt 1"}
+{"at":"2026-12-23T00:07:58.438Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"TIRION_RESULT","step":"invoke_tirion","detail":"failed","tokens":64398,"cost":0}
+{"at":"2026-12-23T00:07:58.442Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"FAILURE","step":"invoke_tirion","detail":"Error: Tirion failed"}
+{"at":"2026-12-23T00:07:58.448Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"COMPLETED","step":"finalize","detail":"invoke_tirion"}
+{"at":"2026-12-23T00:07:58.457Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"HANDOFF","step":"finalize","detail":"verifier"}
+{"at":"2026-12-23T00:07:58.460Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T00:07:58.589Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"REVERTED","step":"finalize","detail":"src/utils.ts typescript:S6606 Error: Tirion failed"}
+{"at":"2026-12-23T00:07:58.598Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":13,"task":"212be88290f8a819","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T00:27:29.163Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"CYCLE","step":"discover","detail":"14"}
+{"at":"2026-12-23T00:27:29.170Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T00:27:30.546Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T00:27:31.264Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T00:27:33.726Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T00:27:34.363Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T00:27:34.774Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T00:27:34.784Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"event":"DISCOVERED","step":"discover","detail":"14 new tasks"}
+{"at":"2026-12-23T00:27:34.797Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T00:27:34.805Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T00:27:34.808Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"ALLOW","step":"classify","detail":"src/url.ts typescript:S6557 61 Use 'String#startsWith' method instead."}
+{"at":"2026-12-23T00:27:34.814Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T00:27:34.821Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T00:27:34.824Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T00:27:35.779Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/4f43edcdec82f0d4"}
+{"at":"2026-12-23T00:27:35.785Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T00:27:35.789Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T00:27:35.794Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/url.ts typescript:S6557 attempt 1"}
+{"at":"2026-12-23T00:27:44.278Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22356,"cost":0}
+{"at":"2026-12-23T00:27:44.283Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-23T00:27:44.291Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-23T00:27:44.293Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-23T00:27:44.305Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-23T00:27:44.308Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-23T00:27:46.219Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-23T00:27:47.032Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-23T00:27:49.988Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-23T00:27:50.002Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/url.ts"}
+{"at":"2026-12-23T00:27:50.007Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-23T00:27:50.010Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-23T00:27:55.919Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/14"}
+{"at":"2026-12-23T00:27:56.389Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:28:06.873Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:28:17.372Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:28:27.858Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:28:38.404Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T00:28:48.688Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T00:28:58.969Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T00:29:09.246Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-23T00:29:10.187Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-23T00:29:10.190Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T00:29:10.312Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"VERIFIED","step":"finalize","detail":"src/url.ts typescript:S6557 be25c9120c9dd6667b4eb3f6bfbfd72077a4eb42 https://github.com/vishal88736/shiftguard-ufo/pull/14 OK"}
+{"at":"2026-12-23T00:29:10.321Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":14,"task":"4f43edcdec82f0d4","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T00:47:29.157Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"CYCLE","step":"discover","detail":"15"}
+{"at":"2026-12-23T00:47:29.166Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T00:47:30.502Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T00:47:31.213Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T00:47:33.664Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T00:47:34.187Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T00:47:34.549Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T00:47:34.562Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"event":"DISCOVERED","step":"discover","detail":"13 new tasks"}
+{"at":"2026-12-23T00:47:34.578Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T00:47:34.591Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T00:47:34.595Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"ALLOW","step":"classify","detail":"src/query.ts typescript:S6557 53 Use 'String#startsWith' method instead."}
+{"at":"2026-12-23T00:47:34.607Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T00:47:34.618Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T00:47:34.623Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T00:47:35.588Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/7559652e23bf4b7e"}
+{"at":"2026-12-23T00:47:35.597Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T00:47:35.601Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T00:47:35.611Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/query.ts typescript:S6557 attempt 1"}
+{"at":"2026-12-23T00:47:45.453Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22808,"cost":0}
+{"at":"2026-12-23T00:47:45.464Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-23T00:47:45.475Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-23T00:47:45.479Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-23T00:47:45.497Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-23T00:47:45.504Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-23T00:47:47.436Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-23T00:47:48.330Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-23T00:47:51.407Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-23T00:47:51.421Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/query.ts"}
+{"at":"2026-12-23T00:47:51.426Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-23T00:47:51.429Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-23T00:47:56.044Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/15"}
+{"at":"2026-12-23T00:47:56.531Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:48:07.026Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:48:17.521Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:48:27.992Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T00:48:38.510Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T00:48:49.015Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T00:48:59.541Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T00:49:10.142Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-23T00:49:10.712Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-23T00:49:10.716Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T00:49:10.835Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"VERIFIED","step":"finalize","detail":"src/query.ts typescript:S6557 b5db6959c36cf4504aae7131f38a0a08a1a96207 https://github.com/vishal88736/shiftguard-ufo/pull/15 OK"}
+{"at":"2026-12-23T00:49:10.845Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":15,"task":"7559652e23bf4b7e","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T01:07:29.163Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"CYCLE","step":"discover","detail":"16"}
+{"at":"2026-12-23T01:07:29.171Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T01:07:30.541Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T01:07:31.275Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T01:07:33.775Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T01:07:34.285Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T01:07:34.643Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T01:07:34.656Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"event":"DISCOVERED","step":"discover","detail":"12 new tasks"}
+{"at":"2026-12-23T01:07:34.671Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T01:07:34.680Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T01:07:34.685Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"ALLOW","step":"classify","detail":"src/parse.ts typescript:S6594 78 Use the \"RegExp.exec()\" method instead."}
+{"at":"2026-12-23T01:07:34.696Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T01:07:34.706Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T01:07:34.711Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T01:07:35.682Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/05c606c5772b6082"}
+{"at":"2026-12-23T01:07:35.689Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T01:07:35.693Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T01:07:35.702Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/parse.ts typescript:S6594 attempt 1"}
+{"at":"2026-12-23T01:07:46.860Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":23022,"cost":0}
+{"at":"2026-12-23T01:07:46.873Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-23T01:07:46.885Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-23T01:07:46.890Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-23T01:07:46.909Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-23T01:07:46.915Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-23T01:07:48.481Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-23T01:07:49.268Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"CHECK","step":"verify_local","detail":"typecheck exit 2"}
+{"at":"2026-12-23T01:07:52.505Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"CHECK","step":"verify_local","detail":"test exit 1"}
+{"at":"2026-12-23T01:07:52.529Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"FAILURE","step":"verify_local","detail":"Error: Local checks failed"}
+{"at":"2026-12-23T01:07:52.539Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"COMPLETED","step":"finalize","detail":"verify_local"}
+{"at":"2026-12-23T01:07:52.543Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T01:07:52.690Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"REVERTED","step":"finalize","detail":"src/parse.ts typescript:S6594 Error: Local checks failed"}
+{"at":"2026-12-23T01:07:52.701Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":16,"task":"05c606c5772b6082","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T01:27:29.142Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"CYCLE","step":"discover","detail":"17"}
+{"at":"2026-12-23T01:27:29.151Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T01:27:30.510Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T01:27:31.207Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T01:27:33.738Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T01:27:34.364Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T01:27:34.746Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T01:27:34.758Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"event":"DISCOVERED","step":"discover","detail":"11 new tasks"}
+{"at":"2026-12-23T01:27:34.773Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T01:27:34.782Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T01:27:34.785Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"ALLOW","step":"classify","detail":"src/parse.ts typescript:S6594 226 Use the \"RegExp.exec()\" method instead."}
+{"at":"2026-12-23T01:27:34.792Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T01:27:34.802Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T01:27:34.805Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T01:27:35.771Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/17d14069beffd197"}
+{"at":"2026-12-23T01:27:35.779Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T01:27:35.784Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T01:27:35.794Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/parse.ts typescript:S6594 attempt 1"}
+{"at":"2026-12-23T01:27:45.996Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22663,"cost":0}
+{"at":"2026-12-23T01:27:46.007Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-23T01:27:46.020Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-23T01:27:46.026Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-23T01:27:46.046Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-23T01:27:46.052Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-23T01:27:47.808Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-23T01:27:48.607Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"CHECK","step":"verify_local","detail":"typecheck exit 0"}
+{"at":"2026-12-23T01:27:51.456Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"CHECK","step":"verify_local","detail":"test exit 0"}
+{"at":"2026-12-23T01:27:51.470Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"LOCAL_VERIFIED","step":"verify_local","detail":"src/parse.ts"}
+{"at":"2026-12-23T01:27:51.475Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"verify_sonar","detail":"verify_local"}
+{"at":"2026-12-23T01:27:51.478Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"verify_sonar","detail":"verify_sonar"}
+{"at":"2026-12-23T01:27:56.211Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"DRAFT","step":"verify_sonar","detail":"https://github.com/vishal88736/shiftguard-ufo/pull/16"}
+{"at":"2026-12-23T01:27:57.110Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T01:28:07.354Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T01:28:17.660Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T01:28:28.244Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"unavailable"}
+{"at":"2026-12-23T01:28:38.859Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T01:28:49.614Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T01:28:59.875Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"NONE"}
+{"at":"2026-12-23T01:29:10.496Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"SONAR_PR","step":"verify_sonar","detail":"OK"}
+{"at":"2026-12-23T01:29:11.018Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"finalize","detail":"verify_sonar"}
+{"at":"2026-12-23T01:29:11.021Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T01:29:11.142Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"VERIFIED","step":"finalize","detail":"src/parse.ts typescript:S6594 f3e4e0ef31749ef3d24042d65ecfc3d29b6637e9 https://github.com/vishal88736/shiftguard-ufo/pull/16 OK"}
+{"at":"2026-12-23T01:29:11.150Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":17,"task":"17d14069beffd197","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T01:47:29.161Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"CYCLE","step":"discover","detail":"18"}
+{"at":"2026-12-23T01:47:29.169Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T01:47:30.556Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T01:47:31.287Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T01:47:34.054Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T01:47:34.575Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T01:47:34.917Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T01:47:34.930Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"event":"DISCOVERED","step":"discover","detail":"10 new tasks"}
+{"at":"2026-12-23T01:47:34.946Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T01:47:34.955Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T01:47:34.960Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"ALLOW","step":"classify","detail":"src/utils.ts typescript:S6594 568 Use the \"RegExp.exec()\" method instead."}
+{"at":"2026-12-23T01:47:34.970Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T01:47:34.979Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T01:47:34.984Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T01:47:36.060Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/3335841bf14a7545"}
+{"at":"2026-12-23T01:47:36.070Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T01:47:36.074Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T01:47:36.084Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/utils.ts typescript:S6594 attempt 1"}
+{"at":"2026-12-23T01:47:46.356Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"TIRION_RESULT","step":"invoke_tirion","detail":"ok","tokens":22679,"cost":0}
+{"at":"2026-12-23T01:47:46.361Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"COMPLETED","step":"inspect_diff","detail":"invoke_tirion"}
+{"at":"2026-12-23T01:47:46.368Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"HANDOFF","step":"inspect_diff","detail":"verifier"}
+{"at":"2026-12-23T01:47:46.371Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"BEGIN","step":"inspect_diff","detail":"inspect_diff"}
+{"at":"2026-12-23T01:47:46.385Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"COMPLETED","step":"verify_local","detail":"inspect_diff"}
+{"at":"2026-12-23T01:47:46.388Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"BEGIN","step":"verify_local","detail":"verify_local"}
+{"at":"2026-12-23T01:47:48.246Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"CHECK","step":"verify_local","detail":"lint exit 0"}
+{"at":"2026-12-23T01:47:49.078Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"CHECK","step":"verify_local","detail":"typecheck exit 2"}
+{"at":"2026-12-23T01:47:52.110Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"CHECK","step":"verify_local","detail":"test exit 1"}
+{"at":"2026-12-23T01:47:52.115Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"FAILURE","step":"verify_local","detail":"Error: Local checks failed"}
+{"at":"2026-12-23T01:47:52.119Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"COMPLETED","step":"finalize","detail":"verify_local"}
+{"at":"2026-12-23T01:47:52.122Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T01:47:52.273Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"REVERTED","step":"finalize","detail":"src/utils.ts typescript:S6594 Error: Local checks failed"}
+{"at":"2026-12-23T01:47:52.279Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":18,"task":"3335841bf14a7545","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T02:07:29.163Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"CYCLE","step":"discover","detail":"19"}
+{"at":"2026-12-23T02:07:29.173Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"HANDOFF","step":"discover","detail":"scout"}
+{"at":"2026-12-23T02:07:30.550Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"CHECK","step":"discover","detail":"lint exit 0"}
+{"at":"2026-12-23T02:07:31.275Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"CHECK","step":"discover","detail":"typecheck exit 0"}
+{"at":"2026-12-23T02:07:33.858Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"CHECK","step":"discover","detail":"test exit 0"}
+{"at":"2026-12-23T02:07:34.514Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"SONAR_MAIN","step":"discover","detail":"OK"}
+{"at":"2026-12-23T02:07:35.039Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"SONAR_DISCOVERY","step":"discover","detail":"vishal88736_shiftguard-ufo • 38 open"}
+{"at":"2026-12-23T02:07:35.052Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"event":"DISCOVERED","step":"discover","detail":"9 new tasks"}
+{"at":"2026-12-23T02:07:35.070Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"HANDOFF","step":"classify","detail":"policy"}
+{"at":"2026-12-23T02:07:35.082Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"BEGIN","step":"classify","detail":"classify"}
+{"at":"2026-12-23T02:07:35.088Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"ALLOW","step":"classify","detail":"src/parse.ts typescript:S6594 114 Use the \"RegExp.exec()\" method instead."}
+{"at":"2026-12-23T02:07:35.098Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"COMPLETED","step":"create_worktree","detail":"classify"}
+{"at":"2026-12-23T02:07:35.107Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"HANDOFF","step":"create_worktree","detail":"fixer"}
+{"at":"2026-12-23T02:07:35.113Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"BEGIN","step":"create_worktree","detail":"create_worktree"}
+{"at":"2026-12-23T02:07:36.079Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"WORKTREE","step":"create_worktree","detail":"shiftguard/410a029a-6602-4cff-afa9-8843836553f7/5c9c235d86f1c6f5"}
+{"at":"2026-12-23T02:07:36.090Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"COMPLETED","step":"invoke_tirion","detail":"create_worktree"}
+{"at":"2026-12-23T02:07:36.094Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"BEGIN","step":"invoke_tirion","detail":"invoke_tirion"}
+{"at":"2026-12-23T02:07:36.106Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"TIRION_CALL","step":"invoke_tirion","detail":"src/parse.ts typescript:S6594 attempt 1"}
+{"at":"2026-12-23T02:08:06.275Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"TIRION_RESULT","step":"invoke_tirion","detail":"failed","tokens":66319,"cost":0}
+{"at":"2026-12-23T02:08:06.281Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"FAILURE","step":"invoke_tirion","detail":"Error: Tirion failed"}
+{"at":"2026-12-23T02:08:06.291Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"COMPLETED","step":"finalize","detail":"invoke_tirion"}
+{"at":"2026-12-23T02:08:06.303Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"HANDOFF","step":"finalize","detail":"verifier"}
+{"at":"2026-12-23T02:08:06.309Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"BEGIN","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T02:08:06.465Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"REVERTED","step":"finalize","detail":"src/parse.ts typescript:S6594 Error: Tirion failed"}
+{"at":"2026-12-23T02:08:06.476Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":19,"task":"5c9c235d86f1c6f5","event":"COMPLETED","step":"finalize","detail":"finalize"}
+{"at":"2026-12-23T02:27:29.163Z","shift":"410a029a-6602-4cff-afa9-8843836553f7","cycle":20,"event":"FINISHED","step":"discover","detail":""}

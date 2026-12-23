@@ -8,7 +8,18 @@ Run `npm ci --ignore-scripts` followed by `npm run ui`, then visit [the homepage
 
 ## Tool disclosure
 
-Tirion is the coding worker and was used locally with Ollama Gemma to fix the [three workflow findings](https://github.com/vishal88736/shiftguard/commit/974cc66) from SonarQube Cloud. Tirion also drafted the result parser and edited the report headings. The workflow edit landed before the session timed out, and the report edit reached the step limit. Codex reviewed the diffs, corrected the generated parser using captured CLI responses and ran the verification suite. Codex CLI scaffolded the project, implemented the initial Omega workflow, tools, recovery harness and tests, and built the local interface with the UI/UX Pro Max skill. Local Gemma can also suggest a review action from aggregate counts. It has no policy or execution authority.
+Tirion is the coding worker and was used locally with Ollama Gemma to fix the [three workflow findings](https://github.com/vishal88736/shiftguard/commit/974cc66) from SonarQube Cloud. Tirion also drafted the result parser and edited the report headings. The workflow edit landed before the session timed out, and the report edit reached the step limit. Codex CLI scaffolded the project, implemented the initial Omega workflow, tools, recovery harness and tests, built the local interface with the UI/UX Pro Max skill, reviewed Tirion's diffs and ran verification. Antigravity later resolved the target SonarCloud baseline/profile setup (`Sonar way comprehensive`), tuned local Tirion prompt/rule triage, enabled CUDA acceleration with `qwen3.5:4b` on Ollama, ran end-to-end smoke tests, and launched/verified the unattended overnight shift. Local Ollama (`gemma4:e4b` by default) can also generate the optional one-line morning report suggestion from aggregate counts; it has no policy or execution authority.
+
+## Overnight shift result
+
+Shift `410a029a-6602-4cff-afa9-8843836553f7` ran continuously for **380.0 minutes (6h 20m)** untouched from `2026-12-22T20:07:29.072Z` to `2026-12-23T02:27:29.163Z` (`0` recoveries, `19` cycles) against the isolated fork [`vishal88736/shiftguard-ufo`](https://github.com/vishal88736/shiftguard-ufo) using Tirion + local Ollama `qwen3.5:4b` on CUDA:
+
+- **14 verified Draft PRs** (PR #2–#4 and #6–#16, all `OPEN` drafts with SonarQube Cloud PR gates returning `OK`; prior smoke test PR #1 is also open as a draft)
+- **5 clean auto-reverts** (PR #5 closed and branch deleted after a 5-minute SonarCloud polling timeout; 2 caught by local `typecheck`/`test`; 2 after `Tirion failed`)
+- **10 non-blocking `PENDING_APPROVAL` items** (2 `CRITICAL` complexity findings, 2 `TODO` comments, 3 deprecated API usages, 1 regex `BUG`, 1 test-fixture `VULNERABILITY`, 1 file-wide disable comment)
+- **104/108 local checks passed** · latest `main` gate **OK** · **564,166 tokens** · **$0** estimated USD
+
+Sanitized evidence is committed in [`runs/morning-report.md`](runs/morning-report.md), [`runs/night-shift.log`](runs/night-shift.log), [`runs/night-shift.jsonl`](runs/night-shift.jsonl), and [`runs/approvals.json`](runs/approvals.json). Draft PRs are never merged automatically.
 
 ## Setup
 
@@ -38,7 +49,7 @@ Fill in the local .env file before running doctor.
 | SONAR_TOKEN | Read access to target issues and gates |
 | GEMMA_MODEL | Optional local Ollama model, blank disables suggestions |
 
-The example is configured for a running Ollama service with `gemma4:e4b` on loopback. Run `ollama pull gemma4:e4b` if the model is absent. With offline Tirion and the local Gemma profile, ShiftGuard starts a temporary loopback endpoint for each worker. It sets the Ollama chat request's `think` flag to false and temperature to zero, relays the original stream, and closes when the worker exits. The installed Tirion version omitted the flag with `--reasoning-effort off`. To use a different configured Tirion provider, remove the example's `TIRION_*` and `OLLAMA_*` settings.
+The example is configured for a running Ollama service with `gemma4:e4b` on loopback (the recorded overnight shift ran with `TIRION_BUILD_BASE_MODEL=qwen3.5:4b` and `OLLAMA_NUM_CTX=16384` on `ollama-cuda`). With offline Tirion and the local Ollama profile, ShiftGuard starts a temporary loopback endpoint for each worker that enforces `temperature: 0`, sets `think: false` for `gemma*` models (since the installed Tirion version omitted it with `--reasoning-effort off`), relays the original stream, and closes when the worker exits. To use a different configured Tirion provider, remove the example's `TIRION_*` and `OLLAMA_*` settings.
 
 The target needs a package-lock.json or pnpm-lock.yaml, npm scripts named lint, typecheck and test, and SonarQube Cloud analysis on draft PRs. Worktrees use `npm ci --ignore-scripts` or `pnpm install --frozen-lockfile --ignore-scripts --prefer-offline`. Install the target’s package manager and verify its frozen install works. The example sets `SHIFT_DNS_ORDER=ipv4first` for hosts with unreliable IPv6. GitHub credentials must permit creating and closing drafts and pushing and deleting ShiftGuard branches. Authorize these actions before starting. The default settings allow one task every 20 minutes for 380 minutes.
 
